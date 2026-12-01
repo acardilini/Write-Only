@@ -17,7 +17,7 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | Base-map sketches, round 1 | Superseded by sketch 5 (built on sketch 4 and the trail-map reference) | [`map/base-map-sketches.png`](map/base-map-sketches.png) and `.svg` |
 | Sketch 5: a trail through one landscape (the model as terrain) | Not taken forward: the map should show the walk's own places | [`map/sketch-05-trail-landscape.png`](map/sketch-05-trail-landscape.png); script [`map/sketch-05-tldraw.js`](map/sketch-05-tldraw.js) |
 | Sketch 6: the walk as a place, after the owner's own drawing | Superseded by sketch 7 (same idea; places reordered, bench added) | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png); script [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js); owner's drawing [`map/owner-sketch-2026-12-01.png`](map/owner-sketch-2026-12-01.png) |
-| Sketch 7: town and country walk, the town map wireframe | **Current; waiting for feedback** | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png); editable on the shared tldraw canvas `n0qvla71`; script [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) |
+| Sketch 7: town and country walk, the town map wireframe | **Current working map** (accepted 1 December 2026; changes as the story develops) | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png); editable on the shared tldraw canvas `n0qvla71`; script [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) |
 
 The claude.ai links are private to the project owner unless shared from each page's Share menu.
 
@@ -73,15 +73,18 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 - The country loop now starts and ends at Home rather than at the Smokehouse, so the town encounters (intensity 1–2) all come before the country ones (3–5).
 - Place IDs follow the map brief: `stop-home`, `stop-high-street`, `stop-market`, `stop-smokehouse`, `stop-farm`, `stop-pond`, `stop-shed`, `stop-petrol`, and `spare-woods`.
 
-The mechanism map, and how the two maps overlay, come next.
+**Owner's response (1 December 2026):** happy with sketch 7 as an initial working map, and happy for it to change. Two decisions:
+
+- **The story leads; the map follows.** We are not forced into a sequence by the map. If, while working on the story, the map should change, we change the map.
+- **Mechanisms come only at the end,** as a reinforcing, metacognitive step. During the walk nothing names or hints at a mechanism; the mechanism map joins the town map at the end.
 
 ## Next steps
 
-1. Give feedback on sketch 7, the town map wireframe.
-2. Sketch the mechanism map as its own wireframe, then test ways for the two maps to overlay and "interact" as the walker moves through the walk.
+1. Write the story of the whole walk: what carries the walker from one encounter to the next, and encounters 4–8 as scenes. Change the map where the story needs it.
+2. Draft the word sets for encounters 4–8, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
 3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
-4. Draft encounters 4–8 and their word sets, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
-5. Plug the maps into the prototype's ending, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
+4. Build the whole walk into the prototype on the town map (v0.4).
+5. Sketch the mechanism map and test how it joins the town map at the end, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
 6. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
 7. Decide where the project lives long term; its own repository is recommended.
 
@@ -89,12 +92,13 @@ The mechanism map, and how the two maps overlay, come next.
 
 A new chat does not remember earlier conversations. Paste this to bring it up to speed:
 
-> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 1: feedback on the town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`), then step 2, the mechanism map. Keep the working agreements in the README.
+> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 1: the story of the whole walk. The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
 
-Make sure the new chat runs on this repository and branch (`claude/dreamy-cerf-eah20u`, which includes everything from `claude/initial-app-development-011CUparkDNUBpxhhApHXBdQ`), and attach the source PDFs listed below if it needs them.
+Make sure the new chat runs on this repository and the latest MRCD branch (`claude/cool-hamilton-8zvh83`, which includes everything from `claude/dreamy-cerf-eah20u`), and attach the source PDFs listed below if it needs them.
 
 ## Working agreements
 
+- **The story leads.** The experience is led by the story and the project's fundamental interests (the hypothesis, the evidence, the walker's experience). The map and other assets change to fit the story, never the other way round.
 - **Phased, with pauses.** Work in clear phases and pause for feedback at the end of each. End each phase with a short "here's what I heard" summary.
 - **Process notes.** A meta-goal is a repeatable process for LLM-assisted visual design. Note what worked and what caused friction at each phase (see the Process log in the brief).
 - **Evidence-based.** Every encounter, word and mechanism link cites the literature, with an evidence level: established, proposed (flagged as speculative by Rothgerber) or our coding.

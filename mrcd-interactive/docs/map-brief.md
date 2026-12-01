@@ -1,6 +1,6 @@
 # Map brief
 
-Snapshot of the Map brief tab of the living Claude Doc, 1 December 2026.
+Snapshot of the Map brief tab of the living Claude Doc, 1 December 2026 (decisions after sketch 7 added the same day).
 
 The map at the end of the walk is the whole of Rothgerber's model drawn as a place, with the walker's own route wandering across it. It should be pared back: the wandering and the connections, and nothing more.
 
@@ -45,6 +45,11 @@ What was taken from them: one ink, a single wandering route, open circles for pl
 
 The end of the walk will show two maps, one of the town and one of the mechanisms, overlaid and shown interacting as people move through the experience. How they interact is to be found by testing (decided 1 December 2026).
 
+**Decided 1 December 2026, after sketch 7:**
+
+- **The story leads; the map follows.** Sketch 7 is a working map, not a fixed sequence. When the story needs a place moved, added or dropped, the map changes to fit.
+- **Mechanisms come only at the end,** as a reinforcing, metacognitive step. During the walk nothing names or hints at a mechanism; the mechanism map joins the town map at the end.
+
 - **Sketch 5** (21 November) drew the model as terrain: woods for prevention, a river for discomfort, a hill for justifications. Not taken forward: the map should show the walk's own places.
 - **Sketch 6** redrew the owner's own rough drawing of the walk as a place, in the flat style of the trail-map reference.
 - **Sketch 7** is the town map wireframe. It keeps the route choice into town, then sends the walker into the country in rising intensity. The country loop starts and ends at Home.
@@ -65,7 +70,7 @@ The end of the walk will show two maps, one of the town and one of the mechanism
 
 Trees and other scenery are fine, and any of it can become a place for a later encounter. The tldraw drawing is a wireframe: groundwork for more complete, better-looking assets later. Files: [`../map/sketch-07-town-and-country.png`](../map/sketch-07-town-and-country.png) and [`../map/sketch-07-tldraw.js`](../map/sketch-07-tldraw.js); editable on the shared tldraw canvas `n0qvla71`.
 
-**Next:** sketch the mechanism map as its own wireframe, then test ways for the two maps to overlay and interact.
+**Next:** write the story of the whole walk (encounters 4–8 and the moments between them), changing the map where the story needs it. Then sketch the mechanism map and test how it joins the town map at the end.
 
 ## Practical limits
 
