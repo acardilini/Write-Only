@@ -1,6 +1,6 @@
 # MRCD Interactive — Project Brief
 
-Snapshot of the living Claude Doc ([MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw)), 21 November 2026.
+Snapshot of the living Claude Doc ([MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw)), 21 November 2026; Process log updated 1 December 2026.
 
 MRCD Interactive is an everyday walk in which hidden reminders of farmed animals surface, people respond in the moment, and at the end they see the trail of mechanisms their mind used. It exists to test one hypothesis: that seeing your own meat-related cognitive dissonance at work changes how you process it.
 
@@ -152,5 +152,6 @@ Notes on the repeatable process for LLM-assisted visual design, one row per phas
 | 4b. Brief review | Reading a written brief surfaced requirements the conversation had not: evidence levels, the full-model map, response paths, the take-home package | Answers to open questions arrive in chat and must be carried into the doc; the doc stays the single source |
 | 5. Prototype and style tiles | A working prototype surfaced content problems within one walk-through; the style tiles made clear what the visual direction is not | Generated visual directions land on familiar genres (survey map, risograph, transit map). The aesthetic should start by hand; Claude then systematises it and builds it in |
 | 6. Reference-led sketching | Reference images plus a few words gave a far clearer direction than generated tiles; rendering and checking sketches before showing them caught overlapping labels | tldraw returned nothing to Claude (no confirmation or view), so sketching moved to SVG |
+| 7. Town map from the owner's drawing | The owner's two-minute rough drawing fixed the layout at once. tldraw works as a wireframe tool when each script is first rendered in a local copy of tldraw and checked | A style reference was read as a layout, so sketch 5 drew the model as terrain. The tldraw connector returns nothing to Claude: no result, error or view |
 
-**Rules to keep:** read the source before the summaries; ask who and why before how it looks; end every phase with a short summary to push against; justify each build stage by the question it answers; state visual directions as hypotheses; for visual work, start from the owner's references and sketch rough options before refining.
+**Rules to keep:** read the source before the summaries; ask who and why before how it looks; end every phase with a short summary to push against; justify each build stage by the question it answers; state visual directions as hypotheses; for visual work, start from the owner's references and sketch rough options before refining; when the layout is unclear, ask for a rough drawing first.

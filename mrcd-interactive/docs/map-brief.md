@@ -1,13 +1,13 @@
 # Map brief
 
-Snapshot of the Map brief tab of the living Claude Doc, 21 November 2026.
+Snapshot of the Map brief tab of the living Claude Doc, 1 December 2026.
 
 The map at the end of the walk is the whole of Rothgerber's model drawn as a place, with the walker's own route wandering across it. It should be pared back: the wandering and the connections, and nothing more.
 
 ## What it must show
 
 1. **All of the model:** 5 triggers, 6 prevention mechanisms, discomfort, 8 reduction mechanisms in 3 groups (about the animal, about the meat, about responsibility) and 2 outcomes. Our 2 additions (awareness as justification, meat attachment) sit apart.
-2. **The walk's stops:** home, the high street, the Smokehouse and the market.
+2. **The walk's stops:** Home, the High Street, the Market, the Smokehouse, the pig farm, the bench by the pond, the animal shed and the petrol station, drawn as a town map of their own (see Rounds 2 and 3).
 3. **The walker's route,** in the order things happened, as a wandering line rather than a straight one.
 4. **Connections:** which mechanisms showed up together at the same stop.
 5. **Three states for every mark:** used, possible on this walk but not used, and not on this walk. The states differ by more than colour (for example filled, outlined, dashed).
@@ -39,7 +39,33 @@ What was taken from them: one ink, a single wandering route, open circles for pl
 3. **The loop:** the walk is a loop home; justifications lead back to it, change leaves it.
 4. **A trail through a landscape:** woods (prevention), a river crossed by bridges (discomfort), hills where justification paths branch and join, and a path off to "change".
 
-**Next:** the owner chooses a layout (or a combination); then one walker's journey is drawn on top in a single colour.
+**Next:** done. The owner then drew the walk's own places instead (Rounds 2 and 3).
+
+## Rounds 2 and 3: two maps, town and mechanisms
+
+The end of the walk will show two maps, one of the town and one of the mechanisms, overlaid and shown interacting as people move through the experience. How they interact is to be found by testing (decided 1 December 2026).
+
+- **Sketch 5** (21 November) drew the model as terrain: woods for prevention, a river for discomfort, a hill for justifications. Not taken forward: the map should show the walk's own places.
+- **Sketch 6** redrew the owner's own rough drawing of the walk as a place, in the flat style of the trail-map reference.
+- **Sketch 7** is the town map wireframe. It keeps the route choice into town, then sends the walker into the country in rising intensity. The country loop starts and ends at Home.
+
+![Sketch 7: the town map wireframe](../map/sketch-07-town-and-country.png)
+
+| Walk order | Place | Encounter | Intensity | ID |
+| --- | --- | --- | --- | --- |
+| Town, either way round | High Street | 2 Butcher's window | 2 | `stop-high-street` |
+| Town, either way round | Market | 3 Vegan stall | 2 | `stop-market` |
+| Town, lunch | Smokehouse | 1 Lunch with a friend | 1 | `stop-smokehouse` |
+| Country, first | Pig farm & petting zoo | 4 Farm open day | 3 | `stop-farm` |
+| Country, second | Bench by the pond | 5 A headline on your phone | 3 | `stop-pond` |
+| Country, third | Animal shed, with a slatted truck on the road | 6 Shed and truck | 4 | `stop-shed` |
+| Country, fourth | Petrol station, with a stock truck at the pumps | 7 Petrol station | 5 | `stop-petrol` |
+| End | Home | 8 Dinner tonight | 1 | `stop-home` |
+| Spare | Woods | A later encounter, such as a wild animal or a hunter with an animal | — | `spare-woods` |
+
+Trees and other scenery are fine, and any of it can become a place for a later encounter. The tldraw drawing is a wireframe: groundwork for more complete, better-looking assets later. Files: [`../map/sketch-07-town-and-country.png`](../map/sketch-07-town-and-country.png) and [`../map/sketch-07-tldraw.js`](../map/sketch-07-tldraw.js); editable on the shared tldraw canvas `n0qvla71`.
+
+**Next:** sketch the mechanism map as its own wireframe, then test ways for the two maps to overlay and interact.
 
 ## Practical limits
 
