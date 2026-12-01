@@ -20,7 +20,8 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | Base-map sketches, round 1 | Superseded by sketch 5 (built on sketch 4 and the trail-map reference) | [`map/base-map-sketches.png`](map/base-map-sketches.png) and `.svg` |
 | Sketch 5: a trail through one landscape (the model as terrain) | Not taken forward: the map should show the walk's own places | [`map/sketch-05-trail-landscape.png`](map/sketch-05-trail-landscape.png); script [`map/sketch-05-tldraw.js`](map/sketch-05-tldraw.js) |
 | Sketch 6: the walk as a place, after the owner's own drawing | Superseded by sketch 7 (same idea; places reordered, bench added) | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png); script [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js); owner's drawing [`map/owner-sketch-2026-12-01.png`](map/owner-sketch-2026-12-01.png) |
-| Sketch 7: town and country walk, the town map wireframe | **Current working map** (accepted 1 December 2026; changes as the story develops) | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png); editable on the shared tldraw canvas `n0qvla71`; script [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) |
+| Sketch 7: town and country walk, the town map wireframe | Superseded by sketch 8 (the country half redrawn to fit the story) | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png); editable on the shared tldraw canvas `n0qvla71`; script [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) |
+| Sketch 8: town and Hollins Farm, the map fitted to the story | **Current; waiting for feedback** | [`map/sketch-08-town-and-hollins.png`](map/sketch-08-town-and-hollins.png); sent to the shared tldraw canvas `n0qvla71` beside sketch 7; script [`map/sketch-08-tldraw.js`](map/sketch-08-tldraw.js) |
 
 The claude.ai links are private to the project owner unless shared from each page's Share menu.
 
@@ -86,7 +87,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 1. ~~Write the story of the whole walk.~~ Done: see [`docs/story.md`](docs/story.md).
 2. ~~Draft the word sets for encounters 4–8, with a literature search per encounter.~~ Done: both batches agreed (1 December 2026); see [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md). The coverage check in `encounters.md` is updated.
 3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
-4. Redraw the town map to fit the story (sketch 8: Hollins Farm at the far end, footpath and lane, the petrol station on the main road), then build the whole walk into the prototype on it (v0.4).
+4. Redraw the town map to fit the story, then build the whole walk into the prototype on it (v0.4). **In progress:** sketch 8 is drawn and waiting for the owner's check; v0.4 comes next.
 5. Sketch the mechanism map and test how it joins the town map at the end, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
 6. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
 7. Decide where the project lives long term; its own repository is recommended.
@@ -137,6 +138,8 @@ Make sure the new chat runs on this repository and the latest MRCD branch (`clau
 | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png) | Sketch 6: the owner's layout in the flat trail-map style |
 | [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js) | The tldraw script that draws sketch 6 |
 | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png) | Sketch 7: the town map wireframe, places in walk order |
+| [`map/sketch-08-town-and-hollins.png`](map/sketch-08-town-and-hollins.png) | Sketch 8: the town map fitted to the agreed story (Hollins Farm, footpath and lane) |
+| [`map/sketch-08-tldraw.js`](map/sketch-08-tldraw.js) | The tldraw script that draws sketch 8 |
 | [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) | The tldraw script that draws sketch 7 |
 | [`map/tldraw-check/`](map/tldraw-check/) | Renders a tldraw script locally to a PNG, because the connector returns nothing |
 

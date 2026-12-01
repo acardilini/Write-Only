@@ -1,6 +1,6 @@
 # Map brief
 
-Snapshot of the Map brief tab of the living Claude Doc, 1 December 2026 (decisions after sketch 7 added the same day).
+Snapshot of the Map brief tab of the living Claude Doc, 1 December 2026 (decisions after sketch 7 and Round 4, sketch 8, added the same day).
 
 The map at the end of the walk is the whole of Rothgerber's model drawn as a place, with the walker's own route wandering across it. It should be pared back: the wandering and the connections, and nothing more.
 
@@ -70,7 +70,36 @@ The end of the walk will show two maps, one of the town and one of the mechanism
 
 Trees and other scenery are fine, and any of it can become a place for a later encounter. The tldraw drawing is a wireframe: groundwork for more complete, better-looking assets later. Files: [`../map/sketch-07-town-and-country.png`](../map/sketch-07-town-and-country.png) and [`../map/sketch-07-tldraw.js`](../map/sketch-07-tldraw.js); editable on the shared tldraw canvas `n0qvla71`.
 
-**Next:** write the story of the whole walk (encounters 4–8 and the moments between them), changing the map where the story needs it. Then sketch the mechanism map and test how it joins the town map at the end.
+**Next:** done: the story and word sets are agreed, and sketch 8 (Round 4) redraws the map to fit them.
+
+## Round 4: sketch 8, the map fitted to the story
+
+Sketch 8 redraws the country half of sketch 7 to fit the agreed story ([`story.md`](story.md)); the town loop is unchanged.
+
+![Sketch 8: the town and Hollins Farm wireframe](../map/sketch-08-town-and-hollins.png)
+
+- **Out to Hollins and back.** From Home, the main road passes the petrol station and splits at a fingerpost: the footpath over the fields, past the pond and the bench, or the lane past the long shed. Both reach Hollins Farm, and you come back the other way.
+- **The petrol station is on the main road,** so every walker passes it twice: quiet on the way out, the truck at the pumps on the way back.
+- **Hollins Farm is one place:** the piglets' pen, the barn and the farm shop, with bunting for the open day.
+- **The shed is Hollins Unit 2,** behind a hedge on the lane, with a gate; the slatted truck is drawn on the lane.
+- **Roads and fields differ:** grey bands under the trail mark the main road and the lane; the footpath has none.
+- **The woods and the spare ring** sit on the footpath, between the pond and the farm.
+
+| Walk order | Place | Encounter | Intensity | ID |
+| --- | --- | --- | --- | --- |
+| Morning, either way round | High Street | 2 Butcher's window | 2 | `stop-high-street` |
+| Morning, either way round | Market | 3 Vegan stall | 2 | `stop-market` |
+| Lunch | Smokehouse | 1 Lunch with Sam | 1 | `stop-smokehouse` |
+| Afternoon, out and back | Petrol station | 7 Petrol station, on the way back | 5 | `stop-petrol` |
+| Afternoon, footpath | Bench by the pond | 5 A headline on your phone | 3 | `stop-pond` |
+| Afternoon, lane | Long shed, Hollins Unit 2 | 6 Shed and truck | 4 | `stop-shed` |
+| Afternoon, far end | Hollins Farm | 4 Farm open day | 3 | `stop-farm` |
+| Evening | Home | 8 Dinner tonight | 1 | `stop-home` |
+| Spare | Woods by the footpath | A later encounter | — | `spare-woods` |
+
+Files: [`../map/sketch-08-town-and-hollins.png`](../map/sketch-08-town-and-hollins.png) and [`../map/sketch-08-tldraw.js`](../map/sketch-08-tldraw.js). The script was also sent to the shared tldraw canvas `n0qvla71`, to the right of sketch 7; the connector still returns nothing, so the PNG is the checked version.
+
+**Next:** the owner's check of sketch 8, then v0.4: the whole walk built into the prototype on this map.
 
 ## Practical limits
 
