@@ -1,6 +1,6 @@
 # Word sets 4–8
 
-Snapshot of the Word sets 4–8 tab of the living Claude Doc, 1 December 2026. Batch 1 of 2, for discussion.
+Snapshot of the Word sets 4–8 tab of the living Claude Doc, 1 December 2026. Batch 1 of 2, agreed except the redrafted exchange at the pen.
 
 Batch 1 is drafted: the walker's reason for going to Hollins, the farm open day (4) and the headline on the phone (5). Each phrase shows which first-round words lead to it, what it points to and its evidence. The same drafts are in [`../prototype/garden.json`](../prototype/garden.json), marked `"draft": true`; the live v0.3 walk is unchanged.
 
@@ -26,7 +26,7 @@ Trigger: admitting the animal was harmed, with a reminder of origin. Intensity 3
 
 1. **Stop at the pen**, or **go straight to the shop** (recorded as avoidance; no words).
 2. At the pen, a piglet noses at your fingers. She has long, almost white eyelashes, like the pig's head in the butcher's window. **Stay a little longer**, or **head to the shop**.
-3. If you stay, you overhear Sam's niece: "Where do they go in autumn?" Then: "Do we eat them? Like bacon?" Her mum leads her away, talking quietly. You don't hear the answer.
+3. If you stay, you overhear Sam's niece, about five, and her parents. She can't read the chalkboard, so she asks what it says. Her dad reads it out. "What's market?" "Where they get sold. For sausages and bacon and that." Her mum gives him a look: "Rob." The girl looks back at the pen. "We had bacon for breakfast." She goes quiet. "Was it one of them?" Her mum leads her away, talking quietly. You don't hear the rest.
 4. Two rounds of words. The first asks "How do you feel, watching them?", or "How do you feel, after what she said?" if you heard her. Words marked "after the child" appear only then.
 5. **The farm shop**, for everyone: "What do you buy for tonight?" Hollins pork sausages, two pork chops, smoked bacon, a veg box, eggs and a loaf, or nothing in the end. What you buy carries into dinner.
 
@@ -115,10 +115,11 @@ Searched on PubMed, 1 December 2026.
 
 - **Children weigh animals more than adults do.** In moral dilemmas, 5–9-year-olds were far less likely than adults to put one human before many dogs or pigs; most children put 10 pigs before one human, while almost all adults chose the human. The authors conclude the human-first view appears late and is likely socially acquired (Wilks et al. 2021; replicated in the US and Spain by Caviola et al. 2026).
 - **Children reason about welfare; adults about "natural".** Asked why it is or isn't okay to eat animals, children (aged 8+) more often mentioned animal welfare, while adolescents and adults more often said it was natural or pointed to humane husbandry (Bagus et al. 2026). This grounds the niece's reaction and the adult phrases "It's the circle of life" and "She'll get used to it".
-- **Parents and the origin of meat.** In a survey of 225 Australian carers, talk about where meat comes from was mostly prompted by cooking at home, not farm shows; urban parents more often said they were conflicted about eating meat; both urban and rural parents felt children should know where food comes from (Bray et al. 2016) → "Kids need to know where food comes from".
+- **Parents and the origin of meat.** In a survey of 225 Australian carers, talk about where meat comes from was mostly prompted by cooking at home, not farm shows; urban parents more often said they were conflicted about eating meat; both urban and rural parents felt children should know where food comes from (Bray et al. 2016) → "Kids need to know where food comes from", and the two parents at the pen: one plain, one protective.
 - **Conscientious omnivores.** Compared with vegetarians, people who eat meat only when it meets ethical standards broke their diet more, felt less guilty about it, rated meat more favourably and animals less favourably (Rothgerber 2015a, 2015b) → the humane-meat phrases and the reasons for going to Hollins.
 - **Food animals are given less mind.** Animals seen as food are ascribed fewer mental capacities, and reminders that meat involves suffering increase this (Bastian et al. 2012); eating meat itself lowered the moral status given to a cow (Loughnan et al. 2010).
 - **Welfare information can unsettle.** Husbandry information framed in absolute terms produced a "sobering realisation" and discomfort in shoppers (Grub & Groeppel-Klein 2026) → the chalkboard's "go to market in autumn".
+- **The sign's euphemism, translated.** "Go to market" is the kind of euphemistic label used along the meat chain (Schüßler et al. 2024). The child's "What's market?" makes an adult say plainly what it means, so the link to bacon comes from her dad, not from her.
 
 **Encounter 5**
 
@@ -126,7 +127,7 @@ Searched on PubMed, 1 December 2026.
 - **Denial of responsibility.** When animal-rights or environmental arguments raised meat eaters' dissonance, their commonest strategies were denying responsibility, denying harm, and voicing beliefs in favour of change (Silva Souza & O'Dwyer 2022).
 - **Shifting blame along the chain.** In 109 media interviews, farmers, processors and retailers shifted responsibility to consumers, politics and economic forces, and used euphemistic labels (Schüßler et al. 2024) → "It's the supermarkets" and the spokesperson's line.
 - **Moral outrage** as an outlet is proposed by Rothgerber (2020) from general findings, not tested for meat, so it stays at "Proposed".
-- **The earlier headline figure** (animals killed per year to feed a family of four rising from 56 to 132) has no source yet, so it is left out of the scene.
+- **The earlier headline figure** (animals killed per year to feed a family of four rising from 56 to 132) has no source, so it is dropped (decided 1 December).
 
 ## Coverage
 
@@ -140,13 +141,15 @@ Every outlet planned for encounters 4 and 5 is offered. Do-gooder derogation, wh
 
 Behavioural change is offered in every second round. The coverage check in `encounters.md` is updated once batch 2 is in.
 
-## Questions for the owner
+## Decided, 1 December 2026
 
-1. **The video.** Watching it pushes encounter 5 towards intensity 4, and for walkers who take the footpath first it comes before the shed. Keep it as an optional second step, or stop at the article?
-2. **The shed at dawn.** The video ends on a long, low shed filmed from the road: an unnamed echo of the shed on the lane. Keep it, or is it too pointed?
-3. **The eyelashes.** The piglet's pale eyelashes echo the pig's head in the butcher's window. Keep?
-4. **The headline figure.** Is there a source for "56 to 132"? If not, it stays out.
-5. **Wording.** Any word or phrase that doesn't sound like something a person would think.
+- **The video stays as an optional second step.** It also leaves room for real footage later, if we want the encounter to be more interactive.
+- **The shed at dawn stays,** as an unnamed echo of the shed on the lane.
+- **The eyelashes stay,** linking the piglet to the butcher's window.
+- **The "56 to 132" figure is dropped.**
+- **The child's question is redrafted.** A five-year-old can't read the sign and wouldn't jump from autumn to bacon on her own. Now she asks what the sign says, her parents answer between them, and only the last step, "Was it one of them?", is hers.
+
+**To check:** the redrafted exchange at the pen, in step 3 of encounter 4 above.
 
 To walk these, the prototype needs three small additions: a question per look-closer step (`ladder[].prompt1`), words that appear only after the child (`minLadder`), and the farm shop (`shop`). They come with v0.4.
 

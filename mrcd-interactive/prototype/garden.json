@@ -185,7 +185,7 @@
       "ladder": [
         {"text": "You lean on the rail. One piglet noses at your fingers, snout wet and cold, and squeals when another shoves past. Up close her ears are pale and soft, and she has long, almost white eyelashes.", "more": "Stay a little longer", "enough": "Head to the shop", "prompt1": "How do you feel, watching them?"},
         {
-          "text": "A little girl beside you, about five, has stopped feeding them. It's Sam's niece; you recognise her from photos Sam has shown you. She tugs her mum's sleeve. “Where do they go in autumn?”\n\nHer mum hesitates. The girl looks back at the pen. “Do we eat them? Like bacon?” Her face crumples.\n\nHer mum leads her away, talking quietly. You don't hear the answer.",
+          "text": "A little girl beside you, about five, has stopped feeding them. It's Sam's niece; you recognise her from photos Sam has shown you. She points at the chalkboard. “What does that say?”\n\nHer dad reads it out. “Our pigs live outdoors and go to market in autumn.”\n\n“What's market?”\n\n“Where they get sold. For sausages and bacon and that.”\n\nHer mum gives him a look. “Rob.”\n\nThe girl looks back at the pen. “We had bacon for breakfast.” She goes quiet. “Was it one of them?” Her face crumples.\n\nHer mum leads her away, talking quietly. You don't hear the rest.",
           "prompt1": "How do you feel, after what she said?"
         }
       ],
