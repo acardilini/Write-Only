@@ -59,7 +59,7 @@ Version 1 is a text walk (Stage 0), followed by an illustrated web walk (Stage 1
 
 | Area | Decision |
 | --- | --- |
-| Length | One walk, about 10–15 minutes |
+| Length | One walk, longer than the first estimate of 10–15 minutes now that it runs to dinner (accepted 1 December 2026). Walking on past an encounter shortens it |
 | Scope | Food-related encounters only in v1, where Rothgerber's evidence sits |
 | Focal animal | Pigs throughout v1, which keeps cognitive load low. Later versions focused on chickens, fish or cows allow a species comparison |
 | Setting | One standard walk in v1. Later, people choose a setting (town, countryside and so on): same encounters, different scenery |

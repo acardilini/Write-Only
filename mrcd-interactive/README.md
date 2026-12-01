@@ -11,7 +11,7 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | Item | State | Where |
 | --- | --- | --- |
 | Project brief, Story, Encounters, Prototype notes, Map brief | Current (Story draft 1 and Map brief decisions added 1 December 2026) | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (five tabs). Copies in [`docs/`](docs/) |
-| Story draft 1: one Saturday, out to Hollins Farm for dinner | **Waiting for discussion** (five questions at its end) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
+| Story draft 2: one Saturday, out to Hollins Farm for dinner | **In discussion** (owner's answers to round 1 in; four new questions at its end) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
 | The Saturday Walk, prototype v0.3 (encounters 1–3 of 8) | Live; walked through twice | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
 | Style tiles: survey map, two-colour print, transit line | Not taken forward: too busy and tied to familiar genres | [Style tiles canvas](https://claude.ai/artifact/LCtW812b6jozPcmrWAG4y3) |
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
