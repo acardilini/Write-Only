@@ -84,7 +84,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 ## Next steps
 
 1. ~~Write the story of the whole walk.~~ Done: see [`docs/story.md`](docs/story.md).
-2. Draft the word sets for encounters 4–8, with a literature search per encounter. **Done:** both batches agreed (1 December 2026); coverage check updated in `encounters.md`. This includes the walker's reason for going to Hollins, the child's question at the open day (and its asked-of-you alternate), and the three dinner tables (alone, family, Sam). Carry the story's changes into `encounters.md` as you go. Pre-approve the PubMed tools so searches don't wait for permission.
+2. ~~Draft the word sets for encounters 4–8, with a literature search per encounter.~~ Done: both batches agreed (1 December 2026); see [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md). The coverage check in `encounters.md` is updated.
 3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
 4. Redraw the town map to fit the story (sketch 8: Hollins Farm at the far end, footpath and lane, the petrol station on the main road), then build the whole walk into the prototype on it (v0.4).
 5. Sketch the mechanism map and test how it joins the town map at the end, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
@@ -95,7 +95,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 
 A new chat does not remember earlier conversations. Paste this to bring it up to speed:
 
-> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 2: word sets and literature for encounters 4–8, following the agreed story in `mrcd-interactive/docs/story.md`. The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
+> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 4: redraw the town map to fit the agreed story (`mrcd-interactive/docs/story.md`), then build the whole walk into the prototype (v0.4) from the agreed word sets in `prototype/garden.json` (`mrcd-interactive/docs/word-sets-4-8.md` lists what v0.4 must support). The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
 
 Make sure the new chat runs on this repository and the latest MRCD branch (`claude/cool-hamilton-8zvh83`, which includes everything from `claude/dreamy-cerf-eah20u`), and attach the source PDFs listed below if it needs them.
 
