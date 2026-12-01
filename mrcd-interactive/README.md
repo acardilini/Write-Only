@@ -96,7 +96,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 
 A new chat does not remember earlier conversations. Paste this to bring it up to speed:
 
-> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 3: the owner's walk-through of prototype v0.4 (the whole walk on the sketch 8 map), then step 5, the mechanism map. The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
+> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 3: the owner's walk-through of prototype v0.4 (the whole walk on the sketch 8 map), then step 5, the mechanism map. The town map wireframe (`mrcd-interactive/map/sketch-08-town-and-hollins.png`, sketch 8) is a working map that changes to fit the story. Keep the working agreements in the README.
 
 Make sure the new chat runs on this repository and the latest MRCD branch (`claude/cool-hamilton-8zvh83`, which includes everything from `claude/dreamy-cerf-eah20u`), and attach the source PDFs listed below if it needs them.
 
