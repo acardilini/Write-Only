@@ -10,7 +10,8 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 
 | Item | State | Where |
 | --- | --- | --- |
-| Project brief, Encounters, Prototype notes, Map brief | Current (Map brief and Process log updated 1 December 2026) | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (four tabs). Copies in [`docs/`](docs/) |
+| Project brief, Story, Encounters, Prototype notes, Map brief | Current (Story draft 1 and Map brief decisions added 1 December 2026) | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (five tabs). Copies in [`docs/`](docs/) |
+| Story draft 1: one Saturday, out to Hollins Farm for dinner | **Waiting for discussion** (five questions at its end) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
 | The Saturday Walk, prototype v0.3 (encounters 1–3 of 8) | Live; walked through twice | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
 | Style tiles: survey map, two-colour print, transit line | Not taken forward: too busy and tied to familiar genres | [Style tiles canvas](https://claude.ai/artifact/LCtW812b6jozPcmrWAG4y3) |
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
@@ -118,6 +119,7 @@ Make sure the new chat runs on this repository and the latest MRCD branch (`clau
 | Path | What it is |
 | --- | --- |
 | [`docs/project-brief.md`](docs/project-brief.md) | Intention, experience, parameters, non-goals, visual direction, development path, open questions, process log |
+| [`docs/story.md`](docs/story.md) | The walk as a story: the day's shape, each moment and the walker's choice there, the threads that tie it together, map changes, open questions |
 | [`docs/encounters.md`](docs/encounters.md) | The eight encounters plus alternates, coverage of all 15 mechanisms, design notes for the word clouds, sources |
 | [`docs/prototype-notes.md`](docs/prototype-notes.md) | Feedback from each prototype walk-through and what changed |
 | [`docs/map-brief.md`](docs/map-brief.md) | What the end-of-walk map must show, how it should feel, and the naming rules that connect a drawing to the prototype |
