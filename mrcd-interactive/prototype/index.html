@@ -411,7 +411,7 @@ function reveal() {
   const used = {};
   S.log.order.forEach((id, i) => mechsFor(S.log.encounters[id]).forEach(m => { (used[m] = used[m] || []).push(i + 1); }));
   const offered = new Set(['avoidance']);
-  Object.values(G.encounters).forEach(e => [...e.round1, ...e.round2].forEach(w => w.points.forEach(p => offered.add(p))));
+  S.log.order.map(id => G.encounters[id]).forEach(e => [...e.round1, ...e.round2].forEach(w => w.points.forEach(p => offered.add(p))));
   const chip = m => {
     const state = used[m] ? 'used' : offered.has(m) ? '' : 'absent';
     return h('span', { class: 'mech ' + state, title: state === 'absent' ? 'Not on this short walk' : MECH(m).plain },
