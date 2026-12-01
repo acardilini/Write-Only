@@ -1,5 +1,5 @@
 {
-  "version": "0.4-draft-encounters-1-8",
+  "version": "0.4",
   "mechanisms": {
     "avoidance": {"name": "Avoidance", "stage": "prevention", "plain": "Not looking, or moving on, so the question never really comes up."},
     "wilful_ignorance": {"name": "Wilful ignorance", "stage": "prevention", "plain": "Choosing not to find out, because knowing would make things harder."},
@@ -29,16 +29,22 @@
     {"id": "vegans", "name": "Presence of vegetarians or vegans"}
   ],
   "beats": {
-    "home": "It's Saturday, late morning, and the week is finally over.\n\nYou've arranged to meet Sam for lunch at the Smokehouse, the barbecue place on Mill Lane. You've got half an hour, and it's a good day for walking.\n\nThere are two ways into town: along the high street, or through the Saturday market.",
+    "home": "It's Saturday, late morning, and the week is finally over.\n\nYou've arranged to meet Sam for lunch at the Smokehouse, the barbecue place on Mill Lane. You've got half an hour, and it's a good day for walking.",
     "leave": "You lock the door behind you. The street is quiet: someone washing a car, a cat asleep on a wall, the smell of cut grass.",
     "toLunch": "You're a little early. Mill Lane is narrow, and you can smell the smoker before you see it.",
     "afterLunch": "You talk about work, and a film Sam keeps telling you to watch. Then Sam heads off, and you take the other way home.",
-    "end": "Home again. You put the kettle on and sit down for a moment.\n\nThat's the end of the walk.",
+    "end": "The plates are cleared and the house is quiet.\n\nThat's the end of the day, and the end of the walk.",
     "home2": "Home again. You drop your keys in the bowl and open the fridge: half an onion, some milk, a jar of mustard. {cooking}\n\nSam said it's open day at Hollins this afternoon, and there's a farm shop. It's a fair walk out of town, but it's a good day for it.",
     "setOut": "You head out along the main road. The petrol station is quiet: one car at the pumps, a man buying a paper.\n\nJust past it are two ways to Hollins: a footpath over the fields, or the lane. You'll come back the other way.",
     "farmLeave": "You leave Hollins with the bag over your shoulder and take the other way back.",
     "evening": "The light is going by the time you reach your street, and your feet ache. You let yourself in and put the bag on the kitchen table.",
-    "home2Cooking": {"alone": "You're cooking just for you tonight.", "family": "You're cooking for four tonight, and Jess doesn't eat meat.", "sam": "You're cooking for Sam tonight."}
+    "home2Cooking": {"alone": "You're cooking just for you tonight.", "family": "You're cooking for four tonight, and Jess doesn't eat meat.", "sam": "You're cooking for Sam tonight."},
+    "homeRoute": "There are two ways into town: along the high street, or through the Saturday market.",
+    "afterLunchSam": "You talk about work, and a film Sam keeps telling you to watch. Then Sam heads off (“See you tonight!”), and you take the other way home.",
+    "footpathOut": "You climb the stile at the end of the main road and take the footpath.",
+    "laneOut": "You stay on the road and turn into the lane.",
+    "toFarm": "You walk on. Before long you can see bunting on the gate at Hollins.",
+    "backToRoad": "You walk on, and the traffic gets louder as you near the main road."
   },
   "company": {
     "prompt": "Before you go: who's eating with you tonight?",
@@ -186,7 +192,6 @@
       ]
     },
     "e4": {
-      "draft": true,
       "title": "Farm open day",
       "place": "Hollins Farm",
       "trigger": "harmed",
@@ -248,7 +253,6 @@
       }
     },
     "e5": {
-      "draft": true,
       "title": "A headline on your phone",
       "place": "The bench by the pond",
       "trigger": "info",
@@ -299,7 +303,6 @@
       ]
     },
     "e6": {
-      "draft": true,
       "title": "Shed and truck",
       "place": "The lane",
       "trigger": "origin",
@@ -350,7 +353,6 @@
       ]
     },
     "e7": {
-      "draft": true,
       "title": "Petrol station",
       "place": "The main road",
       "trigger": "harmed",
@@ -418,11 +420,11 @@
           {"w": "Should get home", "points": ["neutral"], "level": "Our coding", "src": ""},
           {"w": "Getting chilly", "points": ["neutral"], "level": "Our coding", "src": ""},
           {"w": "Just a farm truck", "points": ["neutral"], "level": "Our coding", "src": ""}
-        ]
+        ],
+        "replyQuiet": "In the end you say nothing. They get her up the ramp, and the gate slams."
       }
     },
     "e8": {
-      "draft": true,
       "title": "Dinner tonight",
       "place": "Home",
       "trigger": "admit",
@@ -545,7 +547,6 @@
     }
   },
   "reason": {
-    "draft": true,
     "prompt": "Why Hollins?",
     "hint": "Pick any that fit.",
     "options": [
