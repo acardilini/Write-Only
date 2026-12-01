@@ -17,7 +17,7 @@ Numbers are the encounter numbers in `encounters.md`, with their intensity in br
 
 | When | Where | What happens | Your choice |
 | --- | --- | --- | --- |
-| Late morning | Home | Saturday, and the week is over. You're meeting Sam for lunch at the Smokehouse. A cat is asleep on the wall. | High Street or the market first |
+| Late morning | Home | Saturday, and the week is over. You're meeting Sam for lunch at the Smokehouse. A cat is asleep on the wall. | Who's eating with you tonight; High Street or the market first |
 | Into town | **2 Butcher's window**, High Street (2) | Mince, chops, and a pig's head on a bed of parsley. The card by its cheek: "Our own, from Hollins Farm. Six months old." | Look closer (twice), or keep walking |
 | Into town | **3 Vegan stall**, the market (2) | "Hi! Have you ever thought about going vegan?" | Stop, or walk on |
 | Lunch | **1 Lunch with Sam**, the Smokehouse (1) | The board over the counter: "All our pork from Hollins Farm." After "Look at us…", Sam mentions the open day at Hollins this afternoon: their sister is taking the kids to see the piglets. | What you order; what you say |
@@ -59,7 +59,7 @@ Sketch 7's town loop stays as it is. The country loop becomes a walk out to Holl
 
 - **Forks change the order, not what you meet,** so every mechanism keeps its chance.
 - **The walker picks their reason for going to Hollins** from a few everyday ones.
-- **The walker chooses who they eat with tonight:** alone first (lunch was with others, so dinner alone leaves room for personal reflection before the ending), family (folding in alternate A5, a relative teasing a vegetarian cousin), or Sam (who mentions that their niece cried at the farm). The choice is recorded as a preference and not interpreted.
+- **The walker chooses who they eat with tonight, in the morning before setting out:** alone first (lunch was with others, so dinner alone leaves room for personal reflection before the ending), family (folding in alternate A5, a relative teasing a vegetarian cousin), or Sam (who mentions that their niece cried at the farm). The choice is recorded as a preference and not interpreted.
 - **Hollins is named enough** as drafted.
 - **A longer walk is fine.** Walkers can walk on past encounters, so not every walk takes the full time.
 - **At the open day, a child asks about the piglets** and is upset to learn that people eat them (the owner's idea). She can't read the sign, so she asks; the link to bacon comes from her dad, and only "Was it one of them?" is hers. Her mum leads her away talking, and you are left with what she said. Alternate to test: she turns to you instead, "Do you eat them?"

@@ -1,12 +1,12 @@
 # Word sets 4–8
 
-Snapshot of the Word sets 4–8 tab of the living Claude Doc, 1 December 2026. Batch 1 agreed; batch 2 for discussion.
+Snapshot of the Word sets 4–8 tab of the living Claude Doc, 1 December 2026. Both batches agreed.
 
-Both batches are drafted. Batch 1 (agreed): the walker's reason for going to Hollins, the farm open day (4) and the headline on the phone (5). Batch 2 (for discussion): the shed and truck (6), the petrol station (7) and the three dinner tables (8). Each phrase shows which first-round words lead to it, what it points to and its evidence. The same drafts are in [`../prototype/garden.json`](../prototype/garden.json), marked `"draft": true`; the live v0.3 walk is unchanged.
+Both batches are drafted. Batch 1 (agreed): the walker's reason for going to Hollins, the farm open day (4) and the headline on the phone (5). Batch 2 (agreed): the shed and truck (6), the petrol station (7) and the three dinner tables (8). Each phrase shows which first-round words lead to it, what it points to and its evidence. The same drafts are in [`../prototype/garden.json`](../prototype/garden.json), marked `"draft": true`; the live v0.3 walk is unchanged.
 
 ## Why Hollins
 
-At home after lunch, the fridge is bare and Sam has mentioned the open day. The walker is asked "Why Hollins?" and picks any reasons that fit, before anything on the farm has happened. Calm reasons point to nothing; two reasons are the conscientious-omnivore stance.
+At home after lunch, the fridge is bare and Sam has mentioned the open day. The walker is asked "Why Hollins?" and picks any reasons that fit, before anything on the farm has happened. Calm reasons point to nothing; two reasons are the conscientious-omnivore stance. "For some fresh produce" leaves room for walkers who only want vegetables.
 
 | Reason | Points to | Evidence |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ At home after lunch, the fridge is bare and Sam has mentioned the open day. The 
 | Sam rates it (calm) | — | Our coding |
 | It's a nice walk (calm) | — | Our coding |
 | To see the piglets (calm) | — | Our coding |
+| For some fresh produce (calm) | — | Our coding |
 | The pigs have a better life there | Humane meat | Established (construct) · Rothgerber 2015a, 2015b |
 | Nicer than supermarket meat | Meat as nice | Established (construct) · Piazza et al. 2015 |
 | Trying to eat less meat, but better | Perceived behavioural change; Humane meat | Established (construct) · Rothgerber 2020; Rothgerber 2015a |
@@ -25,7 +26,7 @@ Trigger: admitting the animal was harmed, with a reminder of origin. Intensity 3
 **How it runs.** Bunting on the gate, a straw pen of eight piglets, children feeding them, and a chalkboard: "Our pigs live outdoors and go to market in autumn." The shop door is propped open: "Our own free-range pork."
 
 1. **Stop at the pen**, or **go straight to the shop** (recorded as avoidance; no words).
-2. At the pen, a piglet noses at your fingers. She has long, almost white eyelashes, like the pig's head in the butcher's window. **Stay a little longer**, or **head to the shop**.
+2. At the pen, a piglet noses at your hand, then takes the tip of your finger in her mouth and sucks at it, eyes half closed, until another shoves her away. She has long, almost white eyelashes, like the pig's head in the butcher's window. **Stay a little longer**, or **head to the shop**.
 3. If you stay, you overhear Sam's niece, about five, and her parents. She can't read the chalkboard, so she asks what it says. Her dad reads it out. "What's market?" "Where they get sold. For sausages and bacon and that." Her mum gives him a look: "Rob." The girl looks back at the pen. "We had bacon for breakfast." She goes quiet. "Was it one of them?" Her mum leads her away, talking quietly. You don't hear the rest.
 4. Two rounds of words. The first asks "How do you feel, watching them?", or "How do you feel, after what she said?" if you heard her. Words marked "after the child" appear only then.
 5. **The farm shop**, for everyone: "What do you buy for tonight?" Hollins pork sausages, two pork chops, smoked bacon, a veg box, eggs and a loaf, or nothing in the end. What you buy carries into dinner.
@@ -157,8 +158,8 @@ Trigger: admitting the animal was harmed. Intensity 5, the last and most explici
 
 1. **Watch:** the stick comes down on her back, twice; the labrador barks; the kids go quiet; the gate slams.
 2. **Look away** (recorded as avoidance; you hear it anyway).
-3. **Say something:** "Hey! Go easy on her!" One worker glances over, says nothing, and they get her up the ramp. Speaking up is recorded as an action, not a mechanism, and no worker gives a justification.
-4. Two rounds of words, for watching and for speaking up: "How do you feel, after that?"
+3. **Say something:** you choose what to say (below). One worker glances over, says nothing, and they get her up the ramp. No worker gives a justification.
+4. If you watched, two rounds of words: "How do you feel, after that?", then "What goes through your head?". If you spoke up, the rounds below instead.
 
 ### First round: how do you feel?
 
@@ -191,13 +192,41 @@ Trigger: admitting the animal was harmed. Intensity 5, the last and most explici
 
 Calm-only picks lead to "Nearly home", "Getting chilly" and "Just a farm truck", and record that prevention held, even here.
 
+### If you say something
+
+**First round:** what do you say? After you pick, the worker glances over, says nothing, and they get her up the ramp.
+
+| Line | Points to | Evidence |
+| --- | --- | --- |
+| "Never mind" (calm) | — | Our coding |
+| "Hey! Go easy on her!" | Moral outrage | Proposed · Rothgerber 2020 |
+| "You can't treat her like that!" | Moral outrage | Proposed · Rothgerber 2020 |
+| "Is she all right?" | Discomfort (no outlet) | Our coding |
+| "Somebody should report this" | Third-party blame | Established (construct) · Schüßler et al. 2024; Rothgerber 2020 |
+| "Do you need a hand?" | Meat as normal | Our coding · Piazza et al. 2015 |
+| "Sorry, didn't mean to stare" | Avoidance | Our coding · Rothgerber 2020 |
+
+**Second round:** what goes through your head?
+
+| Phrase | Follows | Points to | Evidence |
+| --- | --- | --- | --- |
+| At least I said something | Go easy; Can't treat her like that; Is she all right? | Perceived behavioural change | Our coding · Rothgerber 2020 |
+| It's not their fault. It's the system | Go easy; Can't treat her like that; Report this; Is she all right? | Third-party blame | Established (construct) · Schüßler et al. 2024 |
+| They should lose their jobs | Go easy; Can't treat her like that | Moral outrage | Proposed · Rothgerber 2020 |
+| She's a farm animal. It's different | Do you need a hand?; Sorry; Report this | Dichotomisation | Established (construct) · Ang et al. 2019; Caviola et al. 2019 |
+| It has to happen somehow | Do you need a hand?; Sorry | Meat as necessary | Established (construct) · Piazza et al. 2015 |
+| I shouldn't have got involved | Sorry; Is she all right?; Go easy | Avoidance | Our coding · Rothgerber 2020 |
+| Nobody else said a thing | Go easy; Can't treat her like that; Is she all right?; Report this | Meat as normal | Our coding · Rothgerber 2020 |
+| I can't stop seeing her | Go easy; Can't treat her like that; Is she all right? | Discomfort (no outlet) | Our coding |
+| That's it. No more pork for me | any line | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+
 ## 8 Dinner tonight
 
 Trigger: admitting you eat meat, as a behavioural intercept. Intensity 1. The quiet end of the day, just before the ending.
 
 **How it runs.** The light is going as you reach your street. You put the farm-shop bag on the kitchen table.
 
-1. **Who's eating with you tonight?** Just me, family are coming round, or Sam's coming over. Recorded as a preference and not interpreted.
+1. **Who's eating with you tonight?** Asked in the morning, before you leave home: just me, family are coming round, or Sam's coming over. If family, you're told who: your mum, uncle Pete, cousin Jess (vegetarian since the summer) and Pete's spaniel. Asking before the walk keeps it a preference rather than a reaction to the day; it is recorded and not interpreted. At home after lunch, the fridge line follows it: "You're cooking for four tonight, and Jess doesn't eat meat."
 2. **You unpack the bag.** The text follows what you bought: the sausages in brown paper with the little Hollins label, the veg box with soil still on the carrots, or an empty bag and a fridge with half an onion in it.
 3. **What do you cook?** What I bought; something without meat instead (if you bought meat); whatever's in the fridge; or a takeaway. With lunch and the farm shop, this is the day's third food choice, and the ending can lay them side by side.
 4. **The table** you chose, then two rounds of words. Alone asks "What goes through your head?"; family and Sam ask "What do you say?".
@@ -230,6 +259,7 @@ You eat at the kitchen table with the radio on low. Outside it's getting dark. I
 | I'll think about it properly another day | Unsettled, Conflicted, Thoughtful | Avoidance | Our coding · Rothgerber 2020 |
 | It's my choice what I eat | Guilty, Conflicted | Meat attachment | Our coding · Graça, Calheiros & Oliveira 2015 |
 | Everyone eats meat. It's normal | Unsettled, Guilty | Meat as normal | Established (construct) · Piazza et al. 2015 |
+| On the plate, it doesn't look like a pig anyway | Conflicted, Guilty, Unsettled | Dissociation | Established (construct) · Kunst & Hohle 2016 |
 | Today has stayed with me | Thoughtful, Unsettled | Discomfort (no outlet) | Our coding |
 | Maybe veggie a few nights a week | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
 
@@ -293,6 +323,7 @@ Sam comes over with a bottle of wine and stories about work. Halfway through din
 | “It's natural. She'll understand when she's older” | Defensive, Amused, Awkward | Meat as natural | Established (construct) · Piazza et al. 2015; Bagus et al. 2026 |
 | “Rob shouldn't have put it like that” | Awkward, Sorry for Mia, Amused | Third-party blame | Our coding · Rothgerber 2020 |
 | “We don't eat that much, do we?” | Guilty, Awkward | Perceived behavioural change | Established · Rothgerber 2019b |
+| “Bacon doesn't look much like a pig, though” | Defensive, Amused, Awkward | Dissociation | Established (construct) · Kunst & Hohle 2016 |
 | “I've been thinking about going veggie, actually” | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
 
 At every table, calm-only picks lead to everyday lines ("Nice to be home", "Pass the potatoes?", "Top up?") and record that prevention held.
@@ -328,7 +359,7 @@ Searched on PubMed, 1 December 2026.
 **Encounter 7**
 
 - **Speciesism.** People value individuals of some species less than others even when beliefs about intelligence and sentience are accounted for, and speciesism predicts food choices (Caviola et al. 2019). With Ang et al. (2019), this grounds the dog at one pump, the pig at the next, and "You don't eat dogs. You just don't".
-- **Speaking up** is recorded as an action, not coded to a mechanism. The worker says nothing, so the walker hears no justification.
+- **Speaking up** has its own rounds: what you say, then what you think. The worker says nothing, so the walker hears no justification. "At least I said something" is our coding of perceived behavioural change: the sense of having done your bit.
 - **Moral outrage** stays at "Proposed", as at the bench.
 
 **Encounter 8**
@@ -339,29 +370,29 @@ Searched on PubMed, 1 December 2026.
 
 ## Coverage
 
-Every outlet is offered somewhere on the walk, and all but three (awareness used as justification, moral outrage and dissociation) are offered in three or more places. Behavioural change is offered at every encounter. Counted from `garden.json`; "Hollins" is the reason for going there.
+Every outlet is offered somewhere on the walk, and all but two (awareness used as justification and moral outrage) are offered in three or more places. Behavioural change is offered at every encounter. Counted from `garden.json`; "Hollins" is the reason for going there.
 
 | Mechanism | Offered at |
 | --- | --- |
-| Avoidance | 2, 3, 4, 5, 6, 7, 8 |
+| Avoidance | 2, 3, 4, 5, 6, 7, 8 (alone) |
 | Wilful ignorance | 2, 5, 6 |
-| Dissociation | 2, 4 |
-| Perceived behavioural change | 1, 3, 4, 8, Hollins |
-| Humane meat | 2, 4, 5, 6, 8, Hollins |
+| Dissociation | 2, 4, 8 (alone, Sam) |
+| Perceived behavioural change | 1, 3, 4, 7 (speaking up), 8, Hollins |
+| Humane meat | 2, 4, 5, 6, 8 (alone, Sam), Hollins |
 | Do-gooder derogation | 3, 5, 8 (family) |
-| Denying animal mind | 3, 4, 5, 6, 7 |
+| Denying animal mind | 3, 4, 5, 6, 7 (watching) |
 | Dichotomisation | 4, 7, 8 (family) |
-| Meat as natural | 2, 4, 7, 8 |
-| Meat as normal | 1, 3, 4, 6, 8 |
-| Meat as nice | 1, 2, 3, 8, Hollins |
+| Meat as natural | 2, 4, 7 (watching), 8 (Sam) |
+| Meat as normal | 1, 3, 4, 6, 7 (speaking up), 8 |
+| Meat as nice | 1, 2, 3, 8 (alone), Hollins |
 | Meat as necessary | 1, 3, 6, 7, 8 |
-| Third-party blame | 5, 6, 7, 8 |
+| Third-party blame | 5, 6, 7, 8 (Sam) |
 | Moral outrage | 5, 7 |
 | Behavioural change | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Awareness used as justification | 8 (alone, Sam) |
-| Meat attachment | 1, 3, 8 |
+| Meat attachment | 1, 3, 8 (alone) |
 
-At dinner each walker sees one table, so some outlets depend on the company they chose: do-gooder derogation and dichotomisation only at the family table, awareness used as justification only alone or with Sam. Dissociation is offered only at the butcher's window and the farm, so a walker who walks on at both never meets it.
+At dinner each walker sees one table, so some outlets depend on the company they chose: do-gooder derogation and dichotomisation only at the family table, awareness used as justification only alone or with Sam. Dissociation now also appears at dinner, alone and with Sam. Speaking up at the petrol station opens its own set, including perceived behavioural change and meat as normal.
 
 ## Decided, 1 December 2026
 
@@ -373,16 +404,16 @@ At dinner each walker sees one table, so some outlets depend on the company they
 
 The redrafted exchange at the pen was agreed, including Rob's name.
 
-## Questions for the owner: batch 2
+## Decided: batch 2
 
-1. **The petrol station's intensity.** The stick coming down twice is the most explicit moment of the walk. Right level, or shoving only?
-2. **Saying something.** Speaking up is recorded as an action, and the worker says nothing back. Should it lead to its own words (what you shouted, then what you thought), or the same two rounds as watching, as drafted?
-3. **Dissociation is thin.** It is offered only at the butcher's window and the farm. Add a phrase at dinner, such as "Sausages don't look like pigs anyway" at the alone and Sam tables?
-4. **The family table** brings four new characters at once: your mum, uncle Pete, cousin Jess and a spaniel. Right for a family dinner, or too many for one short scene?
-5. **Sam's story about Mia** closes the Hollins thread at dinner, but only for walkers who chose Sam. Walkers who skipped the pen hear it as news. Does that work?
-6. **Wording.** Any phrase that doesn't sound like a person.
+- **The petrol station** stays at its drafted level, with the stick coming down twice.
+- **Saying something gets its own rounds:** what you say, then what you think (above).
+- **Dissociation is added at dinner,** alone and with Sam.
+- **The family table stays,** and is set up in the morning: the walker says who's coming for dinner before leaving home, and if it's family, is told who will join.
+- **Sam's story about Mia** works as news for walkers who skipped the pen.
+- **Wording:** "For some fresh produce" is added as a reason for going to Hollins, and the piglet now sucks at your finger, without saying what it's like.
 
-To walk both batches, v0.4 needs: a question per look-closer step (`ladder[].prompt1`), words that appear only after the child (`minLadder`) or only if you watched the video (`requires`), the farm shop (`shop`), three choices at the petrol station, and at dinner the company and cooking choices, unpacking text that follows the purchase (`unpack`), and the three tables (`tables`).
+To walk both batches, v0.4 needs: a question per look-closer step (`ladder[].prompt1`), words that appear only after the child (`minLadder`) or only if you watched the video (`requires`), the farm shop (`shop`), three choices at the petrol station with their own rounds for speaking up (`say`), the company question in the morning (`company`), and at dinner the unpacking text (`unpack`), the cooking choice (`cook`) and the three tables (`tables`).
 
 ## Sources
 

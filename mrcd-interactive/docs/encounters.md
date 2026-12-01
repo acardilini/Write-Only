@@ -1,6 +1,6 @@
 # Encounters
 
-Snapshot of the Encounters tab of the living Claude Doc, 21 November 2026.
+Snapshot of the Encounters tab of the living Claude Doc, 21 November 2026; coverage check updated 1 December 2026.
 
 A longlist for the walk, drawn from Rothgerber (2020) and the studies it cites. The eight core encounters cover every trigger type and all 15 prevention and reduction outlets in his framework. All 13 encounters (8 core, 5 alternates) are marked **Keep** for testing.
 
@@ -27,24 +27,25 @@ All 15 of Rothgerber's outlets are offered at least once, plus our added mechani
 
 | Mechanism | Where it sits in the model | Offered in encounters |
 | --- | --- | --- |
-| Avoidance | Prevention | 2, 5, 6, 7 |
-| Wilful ignorance | Prevention | 5, 6 |
-| Dissociation | Prevention | 2, 4 |
-| Perceived behavioural change | Prevention | 1, 3 |
-| Humane meat ("conscientious" omnivore) | Prevention | 4, 6 |
-| Do-gooder derogation | Prevention | 3 |
-| Denying animal mind | Reduction: animal-based | 4, 6, 7 |
-| Dichotomisation | Reduction: animal-based | 4, 7 |
-| Meat as natural | Reduction: meat-based | 4, 7 |
-| Meat as normal | Reduction: meat-based | 1, 3 |
-| Meat as nice | Reduction: meat-based | 1, 2, 8 |
-| Meat as necessary | Reduction: denial of responsibility | 6, 8 |
-| Third-party blame | Reduction: denial of responsibility | 5, 6 |
+| Avoidance | Prevention | 2, 3, 4, 5, 6, 7, 8 (alone) |
+| Wilful ignorance | Prevention | 2, 5, 6 |
+| Dissociation | Prevention | 2, 4, 8 (alone, Sam) |
+| Perceived behavioural change | Prevention | 1, 3, 4, 7 (speaking up), 8, Hollins |
+| Humane meat ("conscientious" omnivore) | Prevention | 2, 4, 5, 6, 8 (alone, Sam), Hollins |
+| Do-gooder derogation | Prevention | 3, 5, 8 (family) |
+| Denying animal mind | Reduction: animal-based | 3, 4, 5, 6, 7 (watching) |
+| Dichotomisation | Reduction: animal-based | 4, 7, 8 (family) |
+| Meat as natural | Reduction: meat-based | 2, 4, 7 (watching), 8 (Sam) |
+| Meat as normal | Reduction: meat-based | 1, 3, 4, 6, 7 (speaking up), 8 |
+| Meat as nice | Reduction: meat-based | 1, 2, 3, 8 (alone), Hollins |
+| Meat as necessary | Reduction: denial of responsibility | 1, 3, 6, 7, 8 |
+| Third-party blame | Reduction: denial of responsibility | 5, 6, 7, 8 (Sam) |
 | Moral outrage | Reduction: denial of responsibility | 5, 7 |
 | Behavioural change | Outcome | Every encounter |
-| Awareness used as justification | Our addition (our coding) | 8 |
+| Awareness used as justification | Our addition (our coding) | 8 (alone, Sam) |
+| Meat attachment | Our addition (our coding) | 1, 3, 8 (alone) |
 
-With the farm open day as encounter 4, only do-gooder derogation is offered once in the main eight. Alternate A5 (family dinner) gives it a second chance.
+Counted from the word sets as drafted on 1 December, including the reason for going to Hollins ("Hollins"), both ways through the petrol station and the three dinner tables. Every outlet is offered at least twice except awareness used as justification, which is offered at two of the three tables. Do-gooder derogation now has three chances: the vegan stall, the bench and the family table, which folds in alternate A5. Word sets and evidence for 4–8 are in [`word-sets-4-8.md`](word-sets-4-8.md).
 
 ## Alternates
 

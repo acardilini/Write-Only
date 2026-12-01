@@ -34,10 +34,21 @@
     "toLunch": "You're a little early. Mill Lane is narrow, and you can smell the smoker before you see it.",
     "afterLunch": "You talk about work, and a film Sam keeps telling you to watch. Then Sam heads off, and you take the other way home.",
     "end": "Home again. You put the kettle on and sit down for a moment.\n\nThat's the end of the walk.",
-    "home2": "Home again. You drop your keys in the bowl and open the fridge: half an onion, some milk, a jar of mustard. You're cooking tonight.\n\nSam said it's open day at Hollins this afternoon, and there's a farm shop. It's a fair walk out of town, but it's a good day for it.",
+    "home2": "Home again. You drop your keys in the bowl and open the fridge: half an onion, some milk, a jar of mustard. {cooking}\n\nSam said it's open day at Hollins this afternoon, and there's a farm shop. It's a fair walk out of town, but it's a good day for it.",
     "setOut": "You head out along the main road. The petrol station is quiet: one car at the pumps, a man buying a paper.\n\nJust past it are two ways to Hollins: a footpath over the fields, or the lane. You'll come back the other way.",
     "farmLeave": "You leave Hollins with the bag over your shoulder and take the other way back.",
-    "evening": "The light is going by the time you reach your street, and your feet ache. You let yourself in and put the bag on the kitchen table."
+    "evening": "The light is going by the time you reach your street, and your feet ache. You let yourself in and put the bag on the kitchen table.",
+    "home2Cooking": {"alone": "You're cooking just for you tonight.", "family": "You're cooking for four tonight, and Jess doesn't eat meat.", "sam": "You're cooking for Sam tonight."}
+  },
+  "company": {
+    "prompt": "Before you go: who's eating with you tonight?",
+    "preference": true,
+    "options": [
+      {"id": "alone", "label": "Just me", "text": "Just you tonight. That suits you fine."},
+      {"id": "family", "label": "Family are coming round", "text": "Your mum's coming round tonight with your uncle Pete and your cousin Jess, who went vegetarian in the summer. Pete will bring his old spaniel; he always does."},
+      {"id": "sam", "label": "Sam's coming over", "text": "Sam's coming round for dinner too. Lunch and dinner: you'll have caught up on everything."}
+    ],
+    "askAt": "home"
   },
   "encounters": {
     "e1": {
@@ -185,7 +196,7 @@
         {"id": "shop", "label": "Go straight to the shop", "avoid": true, "text": "You go straight in. It's cool inside and smells of coffee and straw. Behind you, the children shriek with laughter.", "src": "Rothgerber 2020"}
       ],
       "ladder": [
-        {"text": "You lean on the rail. One piglet noses at your fingers, snout wet and cold, and squeals when another shoves past. Up close her ears are pale and soft, and she has long, almost white eyelashes.", "more": "Stay a little longer", "enough": "Head to the shop", "prompt1": "How do you feel, watching them?"},
+        {"text": "You lean on the rail. One piglet noses at your hand, snout wet and cold, then takes the tip of your finger in her mouth and sucks at it, eyes half closed, until another shoves her away. Up close her ears are pale and soft, and she has long, almost white eyelashes.", "more": "Stay a little longer", "enough": "Head to the shop", "prompt1": "How do you feel, watching them?"},
         {
           "text": "A little girl beside you, about five, has stopped feeding them. It's Sam's niece; you recognise her from photos Sam has shown you. She points at the chalkboard. “What does that say?”\n\nHer dad reads it out. “Our pigs live outdoors and go to market in autumn.”\n\n“What's market?”\n\n“Where they get sold. For sausages and bacon and that.”\n\nHer mum gives him a look. “Rob.”\n\nThe girl looks back at the pen. “We had bacon for breakfast.” She goes quiet. “Was it one of them?” Her face crumples.\n\nHer mum leads her away, talking quietly. You don't hear the rest.",
           "prompt1": "How do you feel, after what she said?"
@@ -347,7 +358,7 @@
       "pre": [
         {"id": "watch", "label": "Watch", "text": "The stick comes down on her back, twice. The labrador barks. The kids at the next pump have gone quiet. The workers get her up the ramp, and the gate slams."},
         {"id": "away", "label": "Look away", "avoid": true, "text": "You look down and walk faster. You hear it anyway: the shouting, the squealing, a gate slamming.", "src": "Rothgerber 2020"},
-        {"id": "say", "label": "Say something", "spokeUp": true, "text": "“Hey! Go easy on her!” One of them glances over at you, says nothing, and they keep going. They get her up the ramp, and the gate slams."}
+        {"id": "say", "label": "Say something", "spokeUp": true, "say": true}
       ],
       "prompt1": "How do you feel, after that?",
       "prompt2": "What goes through your head?",
@@ -378,22 +389,43 @@
         {"w": "Nearly home", "points": ["neutral"], "level": "Our coding", "src": ""},
         {"w": "Getting chilly", "points": ["neutral"], "level": "Our coding", "src": ""},
         {"w": "Just a farm truck", "points": ["neutral"], "level": "Our coding", "src": ""}
-      ]
+      ],
+      "say": {
+        "prompt1": "What do you say?",
+        "round1": [
+          {"w": "Never mind", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+          {"w": "Hey! Go easy on her!", "points": ["outrage"], "level": "Proposed", "src": "Rothgerber 2020"},
+          {"w": "You can't treat her like that!", "points": ["outrage"], "level": "Proposed", "src": "Rothgerber 2020"},
+          {"w": "Is she all right?", "points": ["arousal"], "level": "Our coding", "src": ""},
+          {"w": "Somebody should report this", "points": ["third_party"], "level": "Established (construct)", "src": "Schüßler et al. 2024; Rothgerber 2020"},
+          {"w": "Do you need a hand?", "points": ["normal"], "level": "Our coding", "src": "Piazza et al. 2015"},
+          {"w": "Sorry, didn't mean to stare", "points": ["avoidance"], "level": "Our coding", "src": "Rothgerber 2020"}
+        ],
+        "reply": "One of them glances over at you, says nothing, and they keep going. They get her up the ramp, and the gate slams.",
+        "prompt2": "What goes through your head?",
+        "round2": [
+          {"w": "At least I said something", "after": ["Hey! Go easy on her!", "You can't treat her like that!", "Is she all right?"], "points": ["perceived_change"], "level": "Our coding", "src": "Rothgerber 2020"},
+          {"w": "It's not their fault. It's the system", "after": ["Hey! Go easy on her!", "You can't treat her like that!", "Somebody should report this", "Is she all right?"], "points": ["third_party"], "level": "Established (construct)", "src": "Schüßler et al. 2024"},
+          {"w": "They should lose their jobs", "after": ["Hey! Go easy on her!", "You can't treat her like that!"], "points": ["outrage"], "level": "Proposed", "src": "Rothgerber 2020"},
+          {"w": "She's a farm animal. It's different", "after": ["Do you need a hand?", "Sorry, didn't mean to stare", "Somebody should report this"], "points": ["dichotomisation"], "level": "Established (construct)", "src": "Ang et al. 2019; Caviola et al. 2019"},
+          {"w": "It has to happen somehow", "after": ["Do you need a hand?", "Sorry, didn't mean to stare"], "points": ["necessary"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+          {"w": "I shouldn't have got involved", "after": ["Sorry, didn't mean to stare", "Is she all right?", "Hey! Go easy on her!"], "points": ["avoidance"], "level": "Our coding", "src": "Rothgerber 2020"},
+          {"w": "Nobody else said a thing", "after": ["Hey! Go easy on her!", "You can't treat her like that!", "Is she all right?", "Somebody should report this"], "points": ["normal"], "level": "Our coding", "src": "Rothgerber 2020"},
+          {"w": "I can't stop seeing her", "after": ["Hey! Go easy on her!", "You can't treat her like that!", "Is she all right?"], "points": ["arousal"], "level": "Our coding", "src": ""},
+          {"w": "That's it. No more pork for me", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
+        ],
+        "light": [
+          {"w": "Should get home", "points": ["neutral"], "level": "Our coding", "src": ""},
+          {"w": "Getting chilly", "points": ["neutral"], "level": "Our coding", "src": ""},
+          {"w": "Just a farm truck", "points": ["neutral"], "level": "Our coding", "src": ""}
+        ]
+      }
     },
     "e8": {
       "draft": true,
       "title": "Dinner tonight",
       "place": "Home",
       "trigger": "admit",
-      "company": {
-        "prompt": "Who's eating with you tonight?",
-        "preference": true,
-        "options": [
-          {"id": "alone", "label": "Just me"},
-          {"id": "family", "label": "Family are coming round"},
-          {"id": "sam", "label": "Sam's coming over"}
-        ]
-      },
       "unpack": {
         "sausages": "You unpack the Hollins sausages: six, plump, in brown paper with the little label.",
         "chops": "You unpack the two pork chops, wrapped in brown paper with the little Hollins label.",
@@ -435,6 +467,7 @@
             {"w": "It's my choice what I eat", "after": ["Guilty", "Conflicted"], "points": ["attachment"], "level": "Our coding", "src": "Graça, Calheiros & Oliveira 2015"},
             {"w": "Everyone eats meat. It's normal", "after": ["Unsettled", "Guilty"], "points": ["normal"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
             {"w": "Today has stayed with me", "after": ["Thoughtful", "Unsettled"], "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "On the plate, it doesn't look like a pig anyway", "after": ["Conflicted", "Guilty", "Unsettled"], "points": ["dissociation"], "level": "Established (construct)", "src": "Kunst & Hohle 2016"},
             {"w": "Maybe veggie a few nights a week", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
           ],
           "light": [
@@ -499,6 +532,7 @@
             {"w": "It's natural. She'll understand when she's older", "after": ["Defensive", "Amused", "Awkward"], "points": ["natural"], "level": "Established (construct)", "src": "Piazza et al. 2015; Bagus et al. 2026"},
             {"w": "Rob shouldn't have put it like that", "after": ["Awkward", "Sorry for Mia", "Amused"], "points": ["third_party"], "level": "Our coding", "src": "Rothgerber 2020"},
             {"w": "We don't eat that much, do we?", "after": ["Guilty", "Awkward"], "points": ["perceived_change"], "level": "Established", "src": "Rothgerber 2019b"},
+            {"w": "Bacon doesn't look much like a pig, though", "after": ["Defensive", "Amused", "Awkward"], "points": ["dissociation"], "level": "Established (construct)", "src": "Kunst & Hohle 2016"},
             {"w": "I've been thinking about going veggie, actually", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
           ],
           "light": [
@@ -519,6 +553,7 @@
       {"w": "Sam rates it", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
       {"w": "It's a nice walk", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
       {"w": "To see the piglets", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+      {"w": "For some fresh produce", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
       {"w": "The pigs have a better life there", "points": ["humane"], "level": "Established (construct)", "src": "Rothgerber 2015a, 2015b"},
       {"w": "Nicer than supermarket meat", "points": ["nice"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
       {"w": "Trying to eat less meat, but better", "points": ["perceived_change", "humane"], "level": "Established (construct)", "src": "Rothgerber 2020; Rothgerber 2015a"}
