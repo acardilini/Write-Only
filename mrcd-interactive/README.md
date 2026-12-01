@@ -4,9 +4,9 @@ An everyday walk in which hidden reminders of farmed animals surface, people res
 
 This folder holds the project's documentation and source files. It lives inside the Write-Only repository for now; moving it to its own repository is one of the next steps.
 
-## Where we are (21 November 2026)
+## Where we are (1 December 2026)
 
-Phases 1–4 are done: review of previous attempts, intention, parameters, and a one-page brief. The project is now in **visual exploration**, alongside a working text prototype.
+Phases 1–4 are done: review of previous attempts, intention, parameters, and a one-page brief. The project is now in **visual exploration**, alongside a working text prototype. The town map has a working layout (sketch 7), drawn in tldraw as a wireframe to build better assets on later.
 
 | Item | State | Where |
 | --- | --- | --- |
@@ -16,7 +16,8 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
 | Base-map sketches, round 1 | Superseded by sketch 5 (built on sketch 4 and the trail-map reference) | [`map/base-map-sketches.png`](map/base-map-sketches.png) and `.svg` |
 | Sketch 5: a trail through one landscape (the model as terrain) | Not taken forward: the map should show the walk's own places | [`map/sketch-05-trail-landscape.png`](map/sketch-05-trail-landscape.png); script [`map/sketch-05-tldraw.js`](map/sketch-05-tldraw.js) |
-| Sketch 6: the walk as a place, after the owner's own drawing | **Waiting for feedback** | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png); editable on the shared tldraw canvas `3f2vflii`; script [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js); owner's drawing [`map/owner-sketch-2026-12-01.png`](map/owner-sketch-2026-12-01.png) |
+| Sketch 6: the walk as a place, after the owner's own drawing | Superseded by sketch 7 (same idea; places reordered, bench added) | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png); script [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js); owner's drawing [`map/owner-sketch-2026-12-01.png`](map/owner-sketch-2026-12-01.png) |
+| Sketch 7: town and country walk, the town map wireframe | **Current; waiting for feedback** | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png); editable on the shared tldraw canvas `n0qvla71`; script [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) |
 
 The claude.ai links are private to the project owner unless shared from each page's Share menu.
 
@@ -54,28 +55,42 @@ Drawn from the owner's rough drawing ([`map/owner-sketch-2026-12-01.png`](map/ow
 
 Base map only: no mechanisms and no walker's route yet.
 
-Open questions for the owner:
+**Owner's answers (1 December 2026):**
 
-1. **Where the other encounters happen.** The places cover encounters 1, 2, 3, 4, 6, 7 and 8 (dinner at Home). Encounter 5, the headline on the phone, has no place yet: a bench by the pond, perhaps?
-2. **Walking order.** Going round the loop either way, the places come in a different order from the intensity order in `encounters.md` (farm 3, headline 3, shed 4, petrol station 5). Swap the shed and the farm, or let the map set the order?
-3. **How the mechanisms appear.** One option: each place gets its own small cluster of the mechanisms its encounter offers (as in sketch 1), and the walker's route steps out to the ones they used. Another: the town map stays clean and the model sits beside it.
-4. **The trees and the pond.** Scenery only, or should they mean something?
+1. **Encounter 5** (the headline on the phone) happens on a bench by the pond.
+2. **Order:** rearrange the places so the walk follows the intensity order. The drawing was indicative of the idea; style and placement should be improved.
+3. **Mechanisms:** there will be **two maps, one of the town and one of the mechanisms**. They overlay and are shown "interacting" as people move through the experience. How that works is to be found by testing.
+4. **Scenery:** the pond holds the bench. Trees are scenery, and other scenery is fine; scenery can also become a place for a later encounter, for example a wild animal, or a hunter with an animal.
+5. **tldraw** was an experiment. This version is a **wireframe**: groundwork for more complete, better-looking assets later.
+
+### Sketch 7: town and country walk, the town map wireframe (1 December 2026)
+
+The town map, laid out so the walk follows the intensity order in `encounters.md`. Ring numbers are the encounter numbers (e1–e8 in `garden.json`).
+
+- **Town loop:** from Home, a crossroads at the corner of the street. Into town along the High Street (2, butcher's window) or past the Market (3, vegan stall), lunch at the Smokehouse (1, lunch with Sam), then back the other way. This keeps the prototype's route choice.
+- **Country loop,** from the same crossroads, always in the same direction: Pig farm & petting zoo (4, farm open day) → bench by the pond (5, a headline on your phone) → Animal shed, with a slatted truck on the road (6, shed and truck) → Petrol station, with a stock truck at the pumps (7) → home (8, dinner tonight).
+- **The woods** are scenery, with a dotted spare ring on the path for a later encounter (a wild animal, a hunter).
+- The country loop now starts and ends at Home rather than at the Smokehouse, so the town encounters (intensity 1–2) all come before the country ones (3–5).
+- Place IDs follow the map brief: `stop-home`, `stop-high-street`, `stop-market`, `stop-smokehouse`, `stop-farm`, `stop-pond`, `stop-shed`, `stop-petrol`, and `spare-woods`.
+
+The mechanism map, and how the two maps overlay, come next.
 
 ## Next steps
 
-1. Give feedback on sketch 6 (layout, places, style) and answer its open questions, then refine it and decide how the mechanisms and the walker's route sit on it.
-2. Carry the chosen map into the Map brief tab of the living doc, with a Process log row for this phase.
-3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
-4. Draft encounters 4–8 and their word sets, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
-5. Plug the chosen map into the prototype's ending, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
-6. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
-7. Decide where the project lives long term; its own repository is recommended.
+1. Give feedback on sketch 7, the town map wireframe.
+2. Sketch the mechanism map as its own wireframe, then test ways for the two maps to overlay and "interact" as the walker moves through the walk.
+3. Carry the map decisions into the Map brief tab of the living doc, with a Process log row for this phase.
+4. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
+5. Draft encounters 4–8 and their word sets, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
+6. Plug the maps into the prototype's ending, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
+7. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
+8. Decide where the project lives long term; its own repository is recommended.
 
 ## Starting a new chat
 
 A new chat does not remember earlier conversations. Paste this to bring it up to speed:
 
-> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 1: feedback on map sketch 6 (`mrcd-interactive/map/sketch-06-walk-as-place.png`), drawn from the owner's own drawing. Keep the working agreements in the README.
+> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 1: feedback on the town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`), then step 2, the mechanism map. Keep the working agreements in the README.
 
 Make sure the new chat runs on this repository and branch (`claude/dreamy-cerf-eah20u`, which includes everything from `claude/initial-app-development-011CUparkDNUBpxhhApHXBdQ`), and attach the source PDFs listed below if it needs them.
 
@@ -113,6 +128,8 @@ Make sure the new chat runs on this repository and branch (`claude/dreamy-cerf-e
 | [`map/owner-sketch-2026-12-01.png`](map/owner-sketch-2026-12-01.png) | The owner's rough drawing of the walk as a place |
 | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png) | Sketch 6: the owner's layout in the flat trail-map style |
 | [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js) | The tldraw script that draws sketch 6 |
+| [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png) | Sketch 7: the town map wireframe, places in walk order |
+| [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) | The tldraw script that draws sketch 7 |
 | [`map/tldraw-check/`](map/tldraw-check/) | Renders a tldraw script locally to a PNG, because the connector returns nothing |
 
 ### Running the prototype locally
