@@ -1,6 +1,6 @@
 # Story: one Saturday
 
-Snapshot of the Story tab of the living Claude Doc, 1 December 2026. Draft 2, for discussion.
+Snapshot of the Story tab of the living Claude Doc, 1 December 2026. Draft 3, agreed with the owner.
 
 One Saturday, from late morning to dinner. You have lunch with Sam in town, then walk out to Hollins Farm to buy something for tonight's dinner. Pigs from Hollins turn up across the day, quietly, and you choose your way at each fork. The map changes to fit the story.
 
@@ -26,7 +26,7 @@ Numbers are the encounter numbers in `encounters.md`, with their intensity in br
 | Setting out | The main road | You pass the petrol station; the forecourt is quiet. Just past it are two ways to Hollins: the footpath over the fields, or the lane. | Footpath or lane; you come back the other way |
 | Footpath | **5 A headline on your phone**, bench by the pond (3) | You sit for a minute. A duck on the water. Your phone buzzes: "Undercover footage from a local pig farm." It doesn't say which. | Read it, or put the phone away |
 | The lane | **6 Shed and truck** (4) | A long windowless shed behind the hedge, a smell, the hum of fans. A gate sign, half under ivy: "Hollins Farm. Unit 2. No entry." A truck with slatted sides passes; a snout at a gap, and the sound of pigs. | Look, or walk on |
-| Mid-afternoon | **4 Farm open day**, Hollins Farm (3) | Children feed piglets in a straw pen; one is Sam's niece. A sign: "Our pigs go to market in autumn." The shop beside the pen: "Our own free-range pork." If you stay at the pen, Sam's niece, about five, tugs her mum's sleeve: "Where do they go in autumn?" Then: "Do we eat them? Like bacon?" Her face crumples. | Stay at the pen or go straight to the shop; what you buy |
+| Mid-afternoon | **4 Farm open day**, Hollins Farm (3) | Children feed piglets in a straw pen; one is Sam's niece. A sign: "Our pigs go to market in autumn." The shop beside the pen: "Our own free-range pork." If you stay at the pen, Sam's niece, about five, tugs her mum's sleeve: "Where do they go in autumn?" Then: "Do we eat them? Like bacon?" Her face crumples. Her mum leads her away, talking quietly, and you're left with what she said. | Stay at the pen or go straight to the shop; what you buy |
 | Late afternoon | **7 Petrol station**, the main road (5) | Both ways back meet the main road. At one pump, a dog in the back of a car is being fussed over. At the next is the slatted truck. A pig slips out onto the forecourt, and two workers shove and prod her back up the ramp. | Watch, look away, or say something |
 | Evening | **8 Dinner tonight**, home (1) | You unpack the farm-shop bag. Alone, it's a quiet end to the day; or family are round, or Sam comes over. What will you cook? | Who you eat with; what you cook, and whether it's what you planned |
 
@@ -59,14 +59,9 @@ Sketch 7's town loop stays as it is. The country loop becomes a walk out to Holl
 
 - **Forks change the order, not what you meet,** so every mechanism keeps its chance.
 - **The walker picks their reason for going to Hollins** from a few everyday ones.
-- **The walker chooses who they eat with tonight.** Alone comes first: lunch was with others, so dinner alone leaves room for personal reflection before the ending. Family, or Sam, are the alternatives.
+- **The walker chooses who they eat with tonight:** alone first (lunch was with others, so dinner alone leaves room for personal reflection before the ending), family (folding in alternate A5, a relative teasing a vegetarian cousin), or Sam (who mentions that their niece cried at the farm). The choice is recorded as a preference and not interpreted.
 - **Hollins is named enough** as drafted.
 - **A longer walk is fine.** Walkers can walk on past encounters, so not every walk takes the full time.
-- **At the open day, a child asks about the piglets** and is upset to learn that people eat them (the owner's idea).
+- **At the open day, a child asks about the piglets** and is upset to learn that people eat them (the owner's idea). You overhear her ask her mum; they walk away talking, and you are left with what she said. Alternate to test: she turns to you instead, "Do you eat them?"
 
-## Questions for the owner
-
-1. **Overheard, or asked of you?** In the draft, the niece asks her mum and you overhear. She could instead turn to you: "Do you eat them?" That makes it "What do you say?" to a child, which is much stronger. Suggestion: overheard, with asked-of-you kept as an alternate to test.
-2. **Does her mum answer?** Anything a parent says ("They go to a lovely farm", "That's what farms are for") is a justification the walker hears before giving their own, and could steer it. Suggestion: she doesn't get the chance; she picks her daughter up, and you are left with it.
-3. **Who can be at the dinner table?** Draft: alone; family, folding in alternate A5 (a relative teases a vegetarian cousin); or Sam, who mentions that their niece cried at the farm. Every version keeps encounter 8's question of what you cook. Is that the right set?
-4. **Is the choice of company recorded or interpreted?** Suggestion: recorded as a preference and not interpreted, like the choice of visual mode.
+**Next:** word sets and literature for encounters 4–8, including the reason for going to Hollins, the child's question and the three dinner tables. Then the map is redrawn to fit.

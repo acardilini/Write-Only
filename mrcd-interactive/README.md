@@ -11,7 +11,7 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | Item | State | Where |
 | --- | --- | --- |
 | Project brief, Story, Encounters, Prototype notes, Map brief | Current (Story draft 1 and Map brief decisions added 1 December 2026) | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (five tabs). Copies in [`docs/`](docs/) |
-| Story draft 2: one Saturday, out to Hollins Farm for dinner | **In discussion** (owner's answers to round 1 in; four new questions at its end) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
+| Story: one Saturday, out to Hollins Farm for dinner | **Agreed** (draft 3, 1 December 2026) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
 | The Saturday Walk, prototype v0.3 (encounters 1–3 of 8) | Live; walked through twice | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
 | Style tiles: survey map, two-colour print, transit line | Not taken forward: too busy and tied to familiar genres | [Style tiles canvas](https://claude.ai/artifact/LCtW812b6jozPcmrWAG4y3) |
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
@@ -81,10 +81,10 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 
 ## Next steps
 
-1. Write the story of the whole walk: what carries the walker from one encounter to the next, and encounters 4–8 as scenes. Change the map where the story needs it.
-2. Draft the word sets for encounters 4–8, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
+1. ~~Write the story of the whole walk.~~ Done: see [`docs/story.md`](docs/story.md).
+2. Draft the word sets for encounters 4–8, with a literature search per encounter. This includes the walker's reason for going to Hollins, the child's question at the open day (and its asked-of-you alternate), and the three dinner tables (alone, family, Sam). Carry the story's changes into `encounters.md` as you go. Pre-approve the PubMed tools so searches don't wait for permission.
 3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
-4. Build the whole walk into the prototype on the town map (v0.4).
+4. Redraw the town map to fit the story (sketch 8: Hollins Farm at the far end, footpath and lane, the petrol station on the main road), then build the whole walk into the prototype on it (v0.4).
 5. Sketch the mechanism map and test how it joins the town map at the end, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
 6. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
 7. Decide where the project lives long term; its own repository is recommended.
@@ -93,7 +93,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 
 A new chat does not remember earlier conversations. Paste this to bring it up to speed:
 
-> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 1: the story of the whole walk. The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
+> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 2: word sets and literature for encounters 4–8, following the agreed story in `mrcd-interactive/docs/story.md`. The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
 
 Make sure the new chat runs on this repository and the latest MRCD branch (`claude/cool-hamilton-8zvh83`, which includes everything from `claude/dreamy-cerf-eah20u`), and attach the source PDFs listed below if it needs them.
 
