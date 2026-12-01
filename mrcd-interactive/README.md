@@ -10,7 +10,7 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 
 | Item | State | Where |
 | --- | --- | --- |
-| Project brief, Encounters, Prototype notes, Map brief | Current | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (four tabs). Copies in [`docs/`](docs/) |
+| Project brief, Encounters, Prototype notes, Map brief | Current (Map brief and Process log updated 1 December 2026) | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (four tabs). Copies in [`docs/`](docs/) |
 | The Saturday Walk, prototype v0.3 (encounters 1–3 of 8) | Live; walked through twice | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
 | Style tiles: survey map, two-colour print, transit line | Not taken forward: too busy and tied to familiar genres | [Style tiles canvas](https://claude.ai/artifact/LCtW812b6jozPcmrWAG4y3) |
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
@@ -79,12 +79,11 @@ The mechanism map, and how the two maps overlay, come next.
 
 1. Give feedback on sketch 7, the town map wireframe.
 2. Sketch the mechanism map as its own wireframe, then test ways for the two maps to overlay and "interact" as the walker moves through the walk.
-3. Carry the map decisions into the Map brief tab of the living doc, with a Process log row for this phase.
-4. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
-5. Draft encounters 4–8 and their word sets, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
-6. Plug the maps into the prototype's ending, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
-7. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
-8. Decide where the project lives long term; its own repository is recommended.
+3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
+4. Draft encounters 4–8 and their word sets, with a literature search per encounter. Pre-approve the PubMed tools so searches don't wait for permission.
+5. Plug the maps into the prototype's ending, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
+6. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
+7. Decide where the project lives long term; its own repository is recommended.
 
 ## Starting a new chat
 
