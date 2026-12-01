@@ -14,14 +14,14 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | Story: one Saturday, out to Hollins Farm for dinner | **Agreed** (draft 3, 1 December 2026) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
 | Word sets, batch 1: why Hollins, the farm open day (4), the headline on your phone (5) | **Agreed** |
 | Word sets, batch 2: shed and truck (6), petrol station (7), dinner at three tables (8) | **Agreed** | Word sets 4–8 tab of the living doc; copy in [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md); drafts in `prototype/garden.json` |
-| The Saturday Walk, prototype v0.3 (encounters 1–3 of 8) | Live; walked through twice | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
+| The Saturday Walk, prototype v0.4 (the whole walk, all 8 encounters, on the sketch 8 map) | **Live; waiting for its first walk-through** (v0.3, encounters 1–3, was walked through twice) | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
 | Style tiles: survey map, two-colour print, transit line | Not taken forward: too busy and tied to familiar genres | [Style tiles canvas](https://claude.ai/artifact/LCtW812b6jozPcmrWAG4y3) |
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
 | Base-map sketches, round 1 | Superseded by sketch 5 (built on sketch 4 and the trail-map reference) | [`map/base-map-sketches.png`](map/base-map-sketches.png) and `.svg` |
 | Sketch 5: a trail through one landscape (the model as terrain) | Not taken forward: the map should show the walk's own places | [`map/sketch-05-trail-landscape.png`](map/sketch-05-trail-landscape.png); script [`map/sketch-05-tldraw.js`](map/sketch-05-tldraw.js) |
 | Sketch 6: the walk as a place, after the owner's own drawing | Superseded by sketch 7 (same idea; places reordered, bench added) | [`map/sketch-06-walk-as-place.png`](map/sketch-06-walk-as-place.png); script [`map/sketch-06-tldraw.js`](map/sketch-06-tldraw.js); owner's drawing [`map/owner-sketch-2026-12-01.png`](map/owner-sketch-2026-12-01.png) |
 | Sketch 7: town and country walk, the town map wireframe | Superseded by sketch 8 (the country half redrawn to fit the story) | [`map/sketch-07-town-and-country.png`](map/sketch-07-town-and-country.png); editable on the shared tldraw canvas `n0qvla71`; script [`map/sketch-07-tldraw.js`](map/sketch-07-tldraw.js) |
-| Sketch 8: town and Hollins Farm, the map fitted to the story | **Current; waiting for feedback** | [`map/sketch-08-town-and-hollins.png`](map/sketch-08-town-and-hollins.png); sent to the shared tldraw canvas `n0qvla71` beside sketch 7; script [`map/sketch-08-tldraw.js`](map/sketch-08-tldraw.js) |
+| Sketch 8: town and Hollins Farm, the map fitted to the story | **Current working map** (accepted 1 December 2026; v0.4 is built on it) | [`map/sketch-08-town-and-hollins.png`](map/sketch-08-town-and-hollins.png); sent to the shared tldraw canvas `n0qvla71` beside sketch 7; script [`map/sketch-08-tldraw.js`](map/sketch-08-tldraw.js) |
 
 The claude.ai links are private to the project owner unless shared from each page's Share menu.
 
@@ -86,8 +86,8 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 
 1. ~~Write the story of the whole walk.~~ Done: see [`docs/story.md`](docs/story.md).
 2. ~~Draft the word sets for encounters 4–8, with a literature search per encounter.~~ Done: both batches agreed (1 December 2026); see [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md). The coverage check in `encounters.md` is updated.
-3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
-4. Redraw the town map to fit the story, then build the whole walk into the prototype on it (v0.4). **In progress:** sketch 8 is drawn and waiting for the owner's check; v0.4 comes next.
+3. Walk through prototype v0.4 and log notes in `docs/prototype-notes.md` (Round 3 lists what to watch for). This replaces the planned v0.3 walk-through: v0.4 contains all of v0.3.
+4. ~~Redraw the town map to fit the story, then build the whole walk into the prototype on it (v0.4).~~ Done: sketch 8 accepted; v0.4 published at the same link.
 5. Sketch the mechanism map and test how it joins the town map at the end, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
 6. Prepare the pilot with 5–6 people: consent note, content warning, debrief and a trimmed set of feedback questions.
 7. Decide where the project lives long term; its own repository is recommended.
@@ -96,7 +96,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 
 A new chat does not remember earlier conversations. Paste this to bring it up to speed:
 
-> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 4: redraw the town map to fit the agreed story (`mrcd-interactive/docs/story.md`), then build the whole walk into the prototype (v0.4) from the agreed word sets in `prototype/garden.json` (`mrcd-interactive/docs/word-sets-4-8.md` lists what v0.4 must support). The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
+> We're working on MRCD Interactive. Read `mrcd-interactive/README.md` first, then the docs in `mrcd-interactive/docs/` (the living version is the Claude Doc linked in the README). We're at the "Next steps" list in the README, starting with step 3: the owner's walk-through of prototype v0.4 (the whole walk on the sketch 8 map), then step 5, the mechanism map. The town map wireframe (`mrcd-interactive/map/sketch-07-town-and-country.png`) is a working map that changes to fit the story. Keep the working agreements in the README.
 
 Make sure the new chat runs on this repository and the latest MRCD branch (`claude/cool-hamilton-8zvh83`, which includes everything from `claude/dreamy-cerf-eah20u`), and attach the source PDFs listed below if it needs them.
 

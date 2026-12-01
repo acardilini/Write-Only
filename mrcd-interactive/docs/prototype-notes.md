@@ -1,6 +1,21 @@
 # Prototype notes
 
-Snapshot of the Prototype notes tab of the living Claude Doc, 21 November 2026. Feedback on each version of [The Saturday Walk](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW), with the change made and its status. Newest round first.
+Snapshot of the Prototype notes tab of the living Claude Doc, 21 November 2026; Round 3 (v0.4) added 1 December 2026. Feedback on each version of [The Saturday Walk](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW), with the change made and its status. Newest round first.
+
+## Round 3: v0.4, the whole walk on the map
+
+**v0.4 published** on 1 December 2026, at the same link. It is the whole agreed walk ([`story.md`](story.md) and [`word-sets-4-8.md`](word-sets-4-8.md)) on sketch 8, waiting for its first walk-through.
+
+| What | In v0.4 |
+| --- | --- |
+| The day | Who's eating with you tonight (morning); High Street or market; lunch with Sam; the other way home; why Hollins; footpath or lane; Hollins Farm and its shop; back the other way; the petrol station; dinner |
+| Encounters | All eight, plus the reason for going to Hollins; the farm shop; three ways through the petrol station (watch, look away, say something, with its own rounds); three dinner tables |
+| The map | A quiet wireframe of sketch 8 replaces the route line. On walking screens your dot moves along the path and leaves a trail; encounters keep a small map at the top; the ending shows your whole route |
+| The ending | As in v0.3, plus your route on the map, the day's three food choices side by side, and one new question: "Did it feel more like a walk or more like a quiz?" |
+| Care | The opening now says that later moments may upset some people, and that you can look away, walk on or stop at any time |
+| Checked | 40 random walks in a headless browser reached the ending with no errors, covering every route, fork, table and purchase; light and dark themes; phone width |
+
+**To note on the walk-through:** whether the map helps it feel walked, not quizzed; the length of the day; the child at the pen; speaking up at the petrol station; the three dinner tables.
 
 ## Round 2: v0.2 walk-through and style tiles
 
@@ -35,3 +50,4 @@ The biggest finding: when the round 2 phrases don't follow from the feeling just
 | v0.1 | Encounters 1–3 as one Saturday: route choice (high street or market), lunch menu, look-or-walk-on, two rounds of word clouds, the trail, the full model as a list map, feedback questions, debrief, copyable walk log |
 | v0.2 | Clear per-encounter questions; second-round phrases tied to specific first-round words; calm-only picks lead to everyday thoughts and record "prevention held"; anger words at the vegan stall; two-step look-closer ladder at the butcher's window |
 | v0.3 | All second-round lines rewritten to sound like people; "What do you say?" with spoken lines at the Smokehouse and vegan stall; the trail labels them "You said" |
+| v0.4 | The whole walk: all eight encounters on one Saturday, on the sketch 8 map with your route drawn as you go; the morning dinner question, why Hollins, the farm shop, speaking up, three dinner tables; a content note at the start; the ending adds your route and your food choices |
