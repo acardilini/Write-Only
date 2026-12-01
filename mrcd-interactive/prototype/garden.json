@@ -1,5 +1,5 @@
 {
-  "version": "0.4-draft-encounters-1-5",
+  "version": "0.4-draft-encounters-1-8",
   "mechanisms": {
     "avoidance": {"name": "Avoidance", "stage": "prevention", "plain": "Not looking, or moving on, so the question never really comes up."},
     "wilful_ignorance": {"name": "Wilful ignorance", "stage": "prevention", "plain": "Choosing not to find out, because knowing would make things harder."},
@@ -35,7 +35,9 @@
     "afterLunch": "You talk about work, and a film Sam keeps telling you to watch. Then Sam heads off, and you take the other way home.",
     "end": "Home again. You put the kettle on and sit down for a moment.\n\nThat's the end of the walk.",
     "home2": "Home again. You drop your keys in the bowl and open the fridge: half an onion, some milk, a jar of mustard. You're cooking tonight.\n\nSam said it's open day at Hollins this afternoon, and there's a farm shop. It's a fair walk out of town, but it's a good day for it.",
-    "setOut": "You head out along the main road. The petrol station is quiet: one car at the pumps, a man buying a paper.\n\nJust past it are two ways to Hollins: a footpath over the fields, or the lane. You'll come back the other way."
+    "setOut": "You head out along the main road. The petrol station is quiet: one car at the pumps, a man buying a paper.\n\nJust past it are two ways to Hollins: a footpath over the fields, or the lane. You'll come back the other way.",
+    "farmLeave": "You leave Hollins with the bag over your shoulder and take the other way back.",
+    "evening": "The light is going by the time you reach your street, and your feet ache. You let yourself in and put the bag on the kitchen table."
   },
   "encounters": {
     "e1": {
@@ -284,6 +286,228 @@
         {"w": "That duck's been at it for ages", "points": ["neutral"], "level": "Our coding", "src": ""},
         {"w": "Should get going", "points": ["neutral"], "level": "Our coding", "src": ""}
       ]
+    },
+    "e6": {
+      "draft": true,
+      "title": "Shed and truck",
+      "place": "The lane",
+      "trigger": "origin",
+      "scene": "The lane narrows between high hedges. Behind one, set back from the road, is a long, low building with no windows, just a row of vents along the roof. There's a smell, sharp like ammonia, and the steady hum of fans.\n\nAt the gate, half under ivy, a sign: “Hollins Farm. Unit 2. No entry.”",
+      "pre": [
+        {"id": "look", "label": "Stop at the gate"},
+        {"id": "walk", "label": "Keep walking", "avoid": true, "text": "You keep walking. Behind you an engine grinds up the lane, and you step into the hedge to let it pass without looking up.", "src": "Rothgerber 2020"}
+      ],
+      "ladder": [
+        {"text": "Through the gate: a concrete yard, a feed silo, a hose coiled by a door. No pigs anywhere. Only the fans, and under them, now and then, a muffled squeal.", "more": "Wait a moment", "enough": "Walk on", "prompt1": "How do you feel, standing here?"},
+        {"text": "An engine grinds up the lane, and you step into the hedge to let it pass. It's a truck with slatted metal sides. As it goes by, a snout pushes through a gap, wet and pink, and you hear them inside: a high squealing, and hooves scrabbling on metal.\n\nThe truck slows at the gate, then carries on up the lane towards the main road.", "prompt1": "How do you feel, hearing them?"}
+      ],
+      "prompt1": "How do you feel, standing here?",
+      "prompt2": "What goes through your head?",
+      "round1": [
+        {"w": "Fine", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "It's just a farm building", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Curious", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Uneasy", "points": ["arousal"], "level": "Proposed", "src": "Rothgerber 2020"},
+        {"w": "Sick", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Sad", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Guilty", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Surprised it's Hollins", "points": ["arousal"], "level": "Our coding", "src": ""},
+        {
+          "w": "It looks like the shed in that video",
+          "requires": {"e5": 2},
+          "points": ["arousal"],
+          "level": "Our coding",
+          "src": ""
+        }
+      ],
+      "round2": [
+        {"w": "I'll just keep walking", "after": ["Uneasy", "Sick", "Sad"], "points": ["avoidance"], "level": "Established (construct)", "src": "Rothgerber 2020"},
+        {"w": "Better not to look too closely", "after": ["Uneasy", "Guilty", "Surprised it's Hollins", "It looks like the shed in that video"], "points": ["wilful_ignorance"], "level": "Established (construct)", "src": "Rothgerber 2020; Leach et al. 2022"},
+        {"w": "They're probably fine in there", "after": ["Uneasy", "Sad", "Guilty"], "points": ["humane"], "level": "Established (construct)", "src": "Rothgerber 2015a"},
+        {"w": "They don't know any different", "after": ["Sad", "Guilty", "Uneasy"], "points": ["deny_mind"], "level": "Established (construct)", "src": "Bastian et al. 2012; Ang et al. 2019"},
+        {"w": "That's what it takes to feed everyone", "after": ["Guilty", "Sick", "Uneasy"], "points": ["necessary"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+        {"w": "Someone must be checking on them", "after": ["Uneasy", "Sad", "Surprised it's Hollins"], "points": ["third_party"], "level": "Established (construct)", "src": "Schüßler et al. 2024; Rothgerber 2020"},
+        {"w": "It's just how farming works now", "after": ["Uneasy", "Sick", "Surprised it's Hollins"], "points": ["normal"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+        {"w": "So not all their pigs live outdoors", "after": ["Surprised it's Hollins", "It looks like the shed in that video"], "points": ["arousal"], "level": "Our coding", "src": ""},
+        {"w": "Free-range from now on, then", "after": ["Guilty", "Sad", "Surprised it's Hollins"], "points": ["humane"], "level": "Our coding", "src": "Rothgerber 2015a"},
+        {"w": "Maybe I'll cut down", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
+      ],
+      "light": [
+        {"w": "Smells like the country", "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Nearly there", "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Lovely hedges along here", "points": ["neutral"], "level": "Our coding", "src": ""}
+      ]
+    },
+    "e7": {
+      "draft": true,
+      "title": "Petrol station",
+      "place": "The main road",
+      "trigger": "harmed",
+      "scene": "Both ways back meet the main road, and the petrol station is busy now. At one pump, a family's car with the boot open: a young labrador in the back, two kids fussing over him, a bowl of water on the forecourt.\n\nAt the next pump stands a truck with slatted metal sides. The ramp at the back is down while the driver fills up, and a pig slips out onto the forecourt. Two workers come round the truck, one with a board, one with a stick, and start shoving her back towards the ramp. She squeals and digs her feet in.",
+      "pre": [
+        {"id": "watch", "label": "Watch", "text": "The stick comes down on her back, twice. The labrador barks. The kids at the next pump have gone quiet. The workers get her up the ramp, and the gate slams."},
+        {"id": "away", "label": "Look away", "avoid": true, "text": "You look down and walk faster. You hear it anyway: the shouting, the squealing, a gate slamming.", "src": "Rothgerber 2020"},
+        {"id": "say", "label": "Say something", "spokeUp": true, "text": "“Hey! Go easy on her!” One of them glances over at you, says nothing, and they keep going. They get her up the ramp, and the gate slams."}
+      ],
+      "prompt1": "How do you feel, after that?",
+      "prompt2": "What goes through your head?",
+      "round1": [
+        {"w": "Fine", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Glad it's over", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Shaken", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Angry", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Sick", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Sad", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Guilty", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+        {"w": "Helpless", "points": ["arousal"], "level": "Our coding", "src": "Silva Souza & O'Dwyer 2022"}
+      ],
+      "round2": [
+        {"w": "Dogs and pigs are different", "after": ["Shaken", "Sad", "Guilty"], "points": ["dichotomisation"], "level": "Established (construct)", "src": "Ang et al. 2019; Caviola et al. 2019"},
+        {"w": "You don't eat dogs. You just don't", "after": ["Shaken", "Guilty", "Angry"], "points": ["dichotomisation"], "level": "Established (construct)", "src": "Caviola et al. 2019; Ang et al. 2019"},
+        {"w": "She doesn't really know what's happening", "after": ["Sad", "Guilty", "Shaken", "Sick"], "points": ["deny_mind"], "level": "Established (construct)", "src": "Bastian et al. 2012; Ang et al. 2019"},
+        {"w": "Those two should be sacked", "after": ["Angry"], "points": ["outrage"], "level": "Proposed", "src": "Rothgerber 2020"},
+        {"w": "That's on the workers, not the farm", "after": ["Angry", "Guilty", "Helpless"], "points": ["third_party"], "level": "Established (construct)", "src": "Schüßler et al. 2024; Rothgerber 2020"},
+        {"w": "It's nature. Animals get eaten", "after": ["Shaken", "Sick", "Guilty"], "points": ["natural"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+        {"w": "It has to happen somehow", "after": ["Sick", "Sad", "Helpless"], "points": ["necessary"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+        {"w": "Not my business", "after": ["Helpless", "Shaken"], "points": ["avoidance"], "level": "Our coding", "src": "Rothgerber 2020"},
+        {"w": "I can't stop seeing her", "after": ["Shaken", "Sad", "Sick"], "points": ["arousal"], "level": "Our coding", "src": ""},
+        {"w": "That's it. No more pork for me", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"},
+        {"w": "I'll go without for a while", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
+      ],
+      "light": [
+        {"w": "Nearly home", "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Getting chilly", "points": ["neutral"], "level": "Our coding", "src": ""},
+        {"w": "Just a farm truck", "points": ["neutral"], "level": "Our coding", "src": ""}
+      ]
+    },
+    "e8": {
+      "draft": true,
+      "title": "Dinner tonight",
+      "place": "Home",
+      "trigger": "admit",
+      "company": {
+        "prompt": "Who's eating with you tonight?",
+        "preference": true,
+        "options": [
+          {"id": "alone", "label": "Just me"},
+          {"id": "family", "label": "Family are coming round"},
+          {"id": "sam", "label": "Sam's coming over"}
+        ]
+      },
+      "unpack": {
+        "sausages": "You unpack the Hollins sausages: six, plump, in brown paper with the little label.",
+        "chops": "You unpack the two pork chops, wrapped in brown paper with the little Hollins label.",
+        "bacon": "You unpack the smoked bacon, in brown paper with the little Hollins label.",
+        "veg_box": "You unpack the veg box: carrots with soil still on, a cabbage, new potatoes, a bunch of herbs.",
+        "eggs": "You unpack half a dozen Hollins eggs and the loaf.",
+        "nothing": "The bag is empty. You open the fridge again: half an onion, some milk, a jar of mustard."
+      },
+      "cook": {
+        "prompt": "What do you cook?",
+        "options": [
+          {"id": "bought", "label": "What I bought", "unless": "nothing"},
+          {"id": "no_meat", "label": "Something without meat instead", "when": "meat"},
+          {"id": "fridge", "label": "Whatever's in the fridge"},
+          {"id": "takeaway", "label": "Get a takeaway"}
+        ]
+      },
+      "tables": {
+        "alone": {
+          "scene": "You eat at the kitchen table with the radio on low. Outside it's getting dark. It's been a long day.",
+          "prompt1": "How do you feel, now the day's done?",
+          "prompt2": "What goes through your head?",
+          "round1": [
+            {"w": "Tired", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Content", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Hungry", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Thoughtful", "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "Guilty", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"},
+            {"w": "Unsettled", "points": ["arousal"], "level": "Proposed", "src": "Rothgerber 2020"},
+            {"w": "Conflicted", "points": ["arousal"], "level": "Established", "src": "Berndsen & van der Pligt 2004; Buttlar & Walther 2018"}
+          ],
+          "round2": [
+            {"w": "I know it's not ideal. I'm still going to eat it", "after": ["Conflicted", "Guilty", "Thoughtful"], "points": ["aware_justify"], "level": "Our coding", "src": "Berndsen & van der Pligt 2004; Buttlar & Walther 2018"},
+            {"w": "I need the protein", "after": ["Guilty", "Conflicted", "Unsettled"], "points": ["necessary"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+            {"w": "It tastes good, that's all there is to it", "after": ["Conflicted", "Guilty"], "points": ["nice"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+            {"w": "I don't eat that much meat anyway", "after": ["Guilty", "Conflicted"], "points": ["perceived_change"], "level": "Established", "src": "Rothgerber 2019b; Macdiarmid et al. 2016"},
+            {"w": "At least it was from a good farm", "after": ["Guilty", "Unsettled", "Thoughtful"], "points": ["humane"], "level": "Established (construct)", "src": "Rothgerber 2015a"},
+            {"w": "I'll think about it properly another day", "after": ["Unsettled", "Conflicted", "Thoughtful"], "points": ["avoidance"], "level": "Our coding", "src": "Rothgerber 2020"},
+            {"w": "It's my choice what I eat", "after": ["Guilty", "Conflicted"], "points": ["attachment"], "level": "Our coding", "src": "Graça, Calheiros & Oliveira 2015"},
+            {"w": "Everyone eats meat. It's normal", "after": ["Unsettled", "Guilty"], "points": ["normal"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+            {"w": "Today has stayed with me", "after": ["Thoughtful", "Unsettled"], "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "Maybe veggie a few nights a week", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
+          ],
+          "light": [
+            {"w": "Nice to be home", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Early night, I think", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "What's on telly?", "points": ["neutral"], "level": "Our coding", "src": ""}
+          ]
+        },
+        "family": {
+          "spoken": true,
+          "scene": "Your mum, your uncle Pete and your cousin Jess come round, and Pete's old spaniel flops under the table. Jess went vegetarian in the summer, so you've made her something separate.\n\nPete nods at Jess's plate. “Still on the rabbit food, Jess?” Everyone laughs except Jess. Under the table, the spaniel is watching your fork.",
+          "prompt1": "How do you feel about what Pete said?",
+          "prompt2": "What do you say?",
+          "round1": [
+            {"w": "Fine", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Amused", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Awkward", "points": ["arousal"], "level": "Proposed", "src": "Rothgerber 2020"},
+            {"w": "Sorry for Jess", "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "Annoyed with Pete", "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "Defensive", "points": ["arousal"], "level": "Proposed", "src": "Rothgerber 2020; Minson & Monin 2012"},
+            {"w": "Guilty", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"}
+          ],
+          "round2": [
+            {"w": "Leave her alone, Pete", "after": ["Sorry for Jess", "Annoyed with Pete", "Awkward"], "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "More for us, then", "after": ["Amused"], "points": ["derogation"], "level": "Our coding", "src": "Minson & Monin 2012"},
+            {"w": "Don't you miss bacon, Jess?", "after": ["Amused", "Defensive"], "points": ["derogation"], "level": "Our coding", "src": "Minson & Monin 2012; Markowski & Roxburgh 2019"},
+            {"w": "It's probably just a phase", "after": ["Amused", "Defensive"], "points": ["derogation"], "level": "Our coding", "src": "Minson & Monin 2012"},
+            {"w": "You need a bit of meat, though, Jess", "after": ["Defensive", "Awkward"], "points": ["necessary"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+            {"w": "We've always had pork on a Saturday", "after": ["Amused", "Awkward", "Defensive"], "points": ["normal"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+            {"w": "Who's a good boy, then?", "after": ["Awkward", "Amused"], "points": ["dichotomisation"], "level": "Our coding", "src": "Ang et al. 2019; Serpell 1986, via Rothgerber 2020"},
+            {"w": "I've been cutting down myself, actually", "after": ["Guilty", "Awkward", "Sorry for Jess"], "points": ["perceived_change"], "level": "Established (construct)", "src": "Rothgerber 2019b; Markowski & Roxburgh 2019"},
+            {"w": "I saw something today that's stuck with me", "after": ["Guilty", "Sorry for Jess", "Annoyed with Pete"], "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "I might try it your way for a bit, Jess", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
+          ],
+          "light": [
+            {"w": "Pass the potatoes?", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Anyone want more?", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "How's work, Jess?", "points": ["neutral"], "level": "Our coding", "src": ""}
+          ]
+        },
+        "sam": {
+          "spoken": true,
+          "scene": "Sam comes over with a bottle of wine and stories about work. Halfway through dinner, Sam laughs. “Did you hear about Mia? She cried all the way home from Hollins. Now she won't touch bacon. My sister's furious with Rob.”\n\nSam looks at your plate, then at you.",
+          "prompt1": "How do you feel about what Sam said?",
+          "prompt2": "What do you say?",
+          "round1": [
+            {"w": "Fine", "light": true, "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Amused", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "Awkward", "points": ["arousal"], "level": "Proposed", "src": "Rothgerber 2020"},
+            {"w": "Sorry for Mia", "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "Glad she said it", "points": ["arousal"], "level": "Our coding", "src": "Wilks et al. 2021"},
+            {"w": "Defensive", "points": ["arousal"], "level": "Proposed", "src": "Rothgerber 2020"},
+            {"w": "Guilty", "points": ["arousal"], "level": "Established", "src": "Rothgerber 2020"}
+          ],
+          "round2": [
+            {"w": "Kids, eh. She'll be back on the bacon by Christmas", "after": ["Amused", "Defensive"], "points": ["normal"], "level": "Our coding", "src": "Wilks et al. 2021; Bagus et al. 2026"},
+            {"w": "I was there, actually. I heard her", "after": ["Awkward", "Guilty", "Sorry for Mia", "Glad she said it"], "points": ["arousal"], "level": "Our coding", "src": ""},
+            {"w": "Honestly? She had a point", "after": ["Guilty", "Glad she said it", "Sorry for Mia"], "points": ["arousal"], "level": "Our coding", "src": "Wilks et al. 2021"},
+            {"w": "I know, I know. But I'm still eating it", "after": ["Guilty", "Awkward", "Defensive"], "points": ["aware_justify"], "level": "Our coding", "src": "Berndsen & van der Pligt 2004; Buttlar & Walther 2018"},
+            {"w": "At least Hollins does it properly", "after": ["Defensive", "Awkward"], "points": ["humane"], "level": "Established (construct)", "src": "Rothgerber 2015a"},
+            {"w": "Kids need meat, though. Growing bodies", "after": ["Defensive"], "points": ["necessary"], "level": "Established (construct)", "src": "Piazza et al. 2015"},
+            {"w": "It's natural. She'll understand when she's older", "after": ["Defensive", "Amused", "Awkward"], "points": ["natural"], "level": "Established (construct)", "src": "Piazza et al. 2015; Bagus et al. 2026"},
+            {"w": "Rob shouldn't have put it like that", "after": ["Awkward", "Sorry for Mia", "Amused"], "points": ["third_party"], "level": "Our coding", "src": "Rothgerber 2020"},
+            {"w": "We don't eat that much, do we?", "after": ["Guilty", "Awkward"], "points": ["perceived_change"], "level": "Established", "src": "Rothgerber 2019b"},
+            {"w": "I've been thinking about going veggie, actually", "after": ["*"], "points": ["behaviour_change"], "level": "Established (intention)", "src": "Tian et al. 2016; Rothgerber 2020"}
+          ],
+          "light": [
+            {"w": "Top up?", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "How's the new job?", "points": ["neutral"], "level": "Our coding", "src": ""},
+            {"w": "She's a funny kid", "points": ["neutral"], "level": "Our coding", "src": ""}
+          ]
+        }
+      }
     }
   },
   "reason": {

@@ -12,7 +12,8 @@ Phases 1–4 are done: review of previous attempts, intention, parameters, and a
 | --- | --- | --- |
 | Project brief, Story, Encounters, Word sets 4–8, Prototype notes, Map brief | Current (Story, Word sets and Map brief decisions added 1 December 2026) | Living doc: [MRCD Interactive — Project Brief](https://claude.ai/artifact/FqVnvcQm773VW29H8eWvkw) (six tabs). Copies in [`docs/`](docs/) |
 | Story: one Saturday, out to Hollins Farm for dinner | **Agreed** (draft 3, 1 December 2026) | Story tab of the living doc; copy in [`docs/story.md`](docs/story.md) |
-| Word sets, batch 1: why Hollins, the farm open day (4), the headline on your phone (5) | **Agreed**, except the redrafted exchange at the pen (to check) | Word sets 4–8 tab of the living doc; copy in [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md); drafts in `prototype/garden.json` |
+| Word sets, batch 1: why Hollins, the farm open day (4), the headline on your phone (5) | **Agreed** |
+| Word sets, batch 2: shed and truck (6), petrol station (7), dinner at three tables (8) | **Waiting for feedback** (six questions) | Word sets 4–8 tab of the living doc; copy in [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md); drafts in `prototype/garden.json` |
 | The Saturday Walk, prototype v0.3 (encounters 1–3 of 8) | Live; walked through twice | [Published prototype](https://claude.ai/artifact/WYb8UcJkaHX2DjDeDjCYsW). Source in [`prototype/`](prototype/) |
 | Style tiles: survey map, two-colour print, transit line | Not taken forward: too busy and tied to familiar genres | [Style tiles canvas](https://claude.ai/artifact/LCtW812b6jozPcmrWAG4y3) |
 | Map starter kit (Inkscape SVG with named parts) | Ready | [`map/mrcd-map-starter.svg`](map/mrcd-map-starter.svg) |
@@ -83,7 +84,7 @@ The town map, laid out so the walk follows the intensity order in `encounters.md
 ## Next steps
 
 1. ~~Write the story of the whole walk.~~ Done: see [`docs/story.md`](docs/story.md).
-2. Draft the word sets for encounters 4–8, with a literature search per encounter. **In progress:** batch 1 (why Hollins, encounters 4 and 5) is agreed, with the exchange at the pen redrafted; batch 2 is encounters 6, 7 and the three dinner tables (8). This includes the walker's reason for going to Hollins, the child's question at the open day (and its asked-of-you alternate), and the three dinner tables (alone, family, Sam). Carry the story's changes into `encounters.md` as you go. Pre-approve the PubMed tools so searches don't wait for permission.
+2. Draft the word sets for encounters 4–8, with a literature search per encounter. **In progress:** batch 1 (why Hollins, encounters 4 and 5) is agreed; batch 2 (encounters 6, 7 and the three dinner tables) is drafted and waiting for feedback. Then update the coverage check in `encounters.md`. This includes the walker's reason for going to Hollins, the child's question at the open day (and its asked-of-you alternate), and the three dinner tables (alone, family, Sam). Carry the story's changes into `encounters.md` as you go. Pre-approve the PubMed tools so searches don't wait for permission.
 3. Walk through prototype v0.3 and log notes on the conversational lines, "What do you say?" versus "What goes through your head?", and the look-closer ladder.
 4. Redraw the town map to fit the story (sketch 8: Hollins Farm at the far end, footpath and lane, the petrol station on the main road), then build the whole walk into the prototype on it (v0.4).
 5. Sketch the mechanism map and test how it joins the town map at the end, using the starter kit's IDs (see [`docs/map-brief.md`](docs/map-brief.md)).
@@ -121,7 +122,7 @@ Make sure the new chat runs on this repository and the latest MRCD branch (`clau
 | --- | --- |
 | [`docs/project-brief.md`](docs/project-brief.md) | Intention, experience, parameters, non-goals, visual direction, development path, open questions, process log |
 | [`docs/story.md`](docs/story.md) | The walk as a story: the day's shape, each moment and the walker's choice there, the threads that tie it together, map changes, open questions |
-| [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md) | Word sets for encounters 4–8, with evidence notes, coverage and sources (batch 1: why Hollins, encounters 4 and 5) |
+| [`docs/word-sets-4-8.md`](docs/word-sets-4-8.md) | Word sets for encounters 4–8 (why Hollins, the farm, the headline, the shed and truck, the petrol station, three dinner tables), with evidence notes, coverage and sources |
 | [`docs/encounters.md`](docs/encounters.md) | The eight encounters plus alternates, coverage of all 15 mechanisms, design notes for the word clouds, sources |
 | [`docs/prototype-notes.md`](docs/prototype-notes.md) | Feedback from each prototype walk-through and what changed |
 | [`docs/map-brief.md`](docs/map-brief.md) | What the end-of-walk map must show, how it should feel, and the naming rules that connect a drawing to the prototype |

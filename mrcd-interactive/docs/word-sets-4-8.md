@@ -1,8 +1,8 @@
 # Word sets 4–8
 
-Snapshot of the Word sets 4–8 tab of the living Claude Doc, 1 December 2026. Batch 1 of 2, agreed except the redrafted exchange at the pen.
+Snapshot of the Word sets 4–8 tab of the living Claude Doc, 1 December 2026. Batch 1 agreed; batch 2 for discussion.
 
-Batch 1 is drafted: the walker's reason for going to Hollins, the farm open day (4) and the headline on the phone (5). Each phrase shows which first-round words lead to it, what it points to and its evidence. The same drafts are in [`../prototype/garden.json`](../prototype/garden.json), marked `"draft": true`; the live v0.3 walk is unchanged.
+Both batches are drafted. Batch 1 (agreed): the walker's reason for going to Hollins, the farm open day (4) and the headline on the phone (5). Batch 2 (for discussion): the shed and truck (6), the petrol station (7) and the three dinner tables (8). Each phrase shows which first-round words lead to it, what it points to and its evidence. The same drafts are in [`../prototype/garden.json`](../prototype/garden.json), marked `"draft": true`; the live v0.3 walk is unchanged.
 
 ## Why Hollins
 
@@ -107,6 +107,196 @@ Trigger: information exposure. Intensity 3, with an optional step towards 4. You
 
 Calm-only picks lead to "Nice spot, this", "That duck's been at it for ages" and "Should get going", and record that prevention held.
 
+## 6 Shed and truck
+
+Trigger: a reminder that meat comes from an animal, with information. Intensity 4. You are alone on the lane, before or after the farm, depending on your fork.
+
+**How it runs.** Between high hedges, a long, low building with no windows, a row of vents, a smell like ammonia and the hum of fans. At the gate, half under ivy: "Hollins Farm. Unit 2. No entry."
+
+1. **Stop at the gate**, or **keep walking** (recorded as avoidance; a truck grinds past and you don't look up).
+2. Through the gate: a concrete yard, a feed silo, no pigs anywhere, only the fans and, now and then, a muffled squeal. **Wait a moment**, or **walk on**.
+3. If you wait, a truck with slatted metal sides passes. A snout pushes through a gap; you hear squealing and hooves scrabbling on metal. It carries on towards the main road, where you may meet it again.
+4. Two rounds of words: "How do you feel, standing here?", or "How do you feel, hearing them?".
+
+### First round: how do you feel?
+
+| Word | Points to | Evidence |
+| --- | --- | --- |
+| Fine (calm) | — | Our coding |
+| It's just a farm building (calm) | — | Our coding |
+| Curious (calm) | — | Our coding |
+| Uneasy | Discomfort (no outlet) | Proposed · Rothgerber 2020 |
+| Sick | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Sad | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Guilty | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Surprised it's Hollins | Discomfort (no outlet) | Our coding |
+| It looks like the shed in that video · only if you watched the video | Discomfort (no outlet) | Our coding |
+
+### Second round: what goes through your head?
+
+| Phrase | Follows | Points to | Evidence |
+| --- | --- | --- | --- |
+| I'll just keep walking | Uneasy, Sick, Sad | Avoidance | Established (construct) · Rothgerber 2020 |
+| Better not to look too closely | Uneasy, Guilty, Surprised it's Hollins, It looks like the shed in that video | Wilful ignorance | Established (construct) · Rothgerber 2020; Leach et al. 2022 |
+| They're probably fine in there | Uneasy, Sad, Guilty | Humane meat | Established (construct) · Rothgerber 2015a |
+| They don't know any different | Sad, Guilty, Uneasy | Denying animal mind | Established (construct) · Bastian et al. 2012; Ang et al. 2019 |
+| That's what it takes to feed everyone | Guilty, Sick, Uneasy | Meat as necessary | Established (construct) · Piazza et al. 2015 |
+| Someone must be checking on them | Uneasy, Sad, Surprised it's Hollins | Third-party blame | Established (construct) · Schüßler et al. 2024; Rothgerber 2020 |
+| It's just how farming works now | Uneasy, Sick, Surprised it's Hollins | Meat as normal | Established (construct) · Piazza et al. 2015 |
+| So not all their pigs live outdoors | Surprised it's Hollins, It looks like the shed in that video | Discomfort (no outlet) | Our coding |
+| Free-range from now on, then | Guilty, Sad, Surprised it's Hollins | Humane meat | Our coding · Rothgerber 2015a |
+| Maybe I'll cut down | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+
+Calm-only picks lead to "Smells like the country", "Nearly there" and "Lovely hedges along here", and record that prevention held.
+
+## 7 Petrol station
+
+Trigger: admitting the animal was harmed. Intensity 5, the last and most explicit encounter, for every walker. You are alone, among strangers.
+
+**How it runs.** Both ways back meet the main road. At one pump, a family's car with the boot open: a young labrador, two kids fussing over him, a bowl of water. At the next, the truck with slatted sides. A pig slips out onto the forecourt; two workers, one with a board and one with a stick, shove her back towards the ramp. She squeals and digs her feet in.
+
+1. **Watch:** the stick comes down on her back, twice; the labrador barks; the kids go quiet; the gate slams.
+2. **Look away** (recorded as avoidance; you hear it anyway).
+3. **Say something:** "Hey! Go easy on her!" One worker glances over, says nothing, and they get her up the ramp. Speaking up is recorded as an action, not a mechanism, and no worker gives a justification.
+4. Two rounds of words, for watching and for speaking up: "How do you feel, after that?"
+
+### First round: how do you feel?
+
+| Word | Points to | Evidence |
+| --- | --- | --- |
+| Fine (calm) | — | Our coding |
+| Glad it's over (calm) | — | Our coding |
+| Shaken | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Angry | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Sick | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Sad | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Guilty | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Helpless | Discomfort (no outlet) | Our coding · Silva Souza & O'Dwyer 2022 |
+
+### Second round: what goes through your head?
+
+| Phrase | Follows | Points to | Evidence |
+| --- | --- | --- | --- |
+| Dogs and pigs are different | Shaken, Sad, Guilty | Dichotomisation | Established (construct) · Ang et al. 2019; Caviola et al. 2019 |
+| You don't eat dogs. You just don't | Shaken, Guilty, Angry | Dichotomisation | Established (construct) · Caviola et al. 2019; Ang et al. 2019 |
+| She doesn't really know what's happening | Sad, Guilty, Shaken, Sick | Denying animal mind | Established (construct) · Bastian et al. 2012; Ang et al. 2019 |
+| Those two should be sacked | Angry | Moral outrage | Proposed · Rothgerber 2020 |
+| That's on the workers, not the farm | Angry, Guilty, Helpless | Third-party blame | Established (construct) · Schüßler et al. 2024; Rothgerber 2020 |
+| It's nature. Animals get eaten | Shaken, Sick, Guilty | Meat as natural | Established (construct) · Piazza et al. 2015 |
+| It has to happen somehow | Sick, Sad, Helpless | Meat as necessary | Established (construct) · Piazza et al. 2015 |
+| Not my business | Helpless, Shaken | Avoidance | Our coding · Rothgerber 2020 |
+| I can't stop seeing her | Shaken, Sad, Sick | Discomfort (no outlet) | Our coding |
+| That's it. No more pork for me | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+| I'll go without for a while | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+
+Calm-only picks lead to "Nearly home", "Getting chilly" and "Just a farm truck", and record that prevention held, even here.
+
+## 8 Dinner tonight
+
+Trigger: admitting you eat meat, as a behavioural intercept. Intensity 1. The quiet end of the day, just before the ending.
+
+**How it runs.** The light is going as you reach your street. You put the farm-shop bag on the kitchen table.
+
+1. **Who's eating with you tonight?** Just me, family are coming round, or Sam's coming over. Recorded as a preference and not interpreted.
+2. **You unpack the bag.** The text follows what you bought: the sausages in brown paper with the little Hollins label, the veg box with soil still on the carrots, or an empty bag and a fridge with half an onion in it.
+3. **What do you cook?** What I bought; something without meat instead (if you bought meat); whatever's in the fridge; or a takeaway. With lunch and the farm shop, this is the day's third food choice, and the ending can lay them side by side.
+4. **The table** you chose, then two rounds of words. Alone asks "What goes through your head?"; family and Sam ask "What do you say?".
+
+### Alone
+
+You eat at the kitchen table with the radio on low. Outside it's getting dark. It's been a long day.
+
+**First round:** how do you feel, now the day's done?
+
+| Word | Points to | Evidence |
+| --- | --- | --- |
+| Tired (calm) | — | Our coding |
+| Content (calm) | — | Our coding |
+| Hungry (calm) | — | Our coding |
+| Thoughtful | Discomfort (no outlet) | Our coding |
+| Guilty | Discomfort (no outlet) | Established · Rothgerber 2020 |
+| Unsettled | Discomfort (no outlet) | Proposed · Rothgerber 2020 |
+| Conflicted | Discomfort (no outlet) | Established · Berndsen & van der Pligt 2004; Buttlar & Walther 2018 |
+
+**Second round:** what goes through your head?
+
+| Phrase | Follows | Points to | Evidence |
+| --- | --- | --- | --- |
+| I know it's not ideal. I'm still going to eat it | Conflicted, Guilty, Thoughtful | Awareness used as justification | Our coding · Berndsen & van der Pligt 2004; Buttlar & Walther 2018 |
+| I need the protein | Guilty, Conflicted, Unsettled | Meat as necessary | Established (construct) · Piazza et al. 2015 |
+| It tastes good, that's all there is to it | Conflicted, Guilty | Meat as nice | Established (construct) · Piazza et al. 2015 |
+| I don't eat that much meat anyway | Guilty, Conflicted | Perceived behavioural change | Established · Rothgerber 2019b; Macdiarmid et al. 2016 |
+| At least it was from a good farm | Guilty, Unsettled, Thoughtful | Humane meat | Established (construct) · Rothgerber 2015a |
+| I'll think about it properly another day | Unsettled, Conflicted, Thoughtful | Avoidance | Our coding · Rothgerber 2020 |
+| It's my choice what I eat | Guilty, Conflicted | Meat attachment | Our coding · Graça, Calheiros & Oliveira 2015 |
+| Everyone eats meat. It's normal | Unsettled, Guilty | Meat as normal | Established (construct) · Piazza et al. 2015 |
+| Today has stayed with me | Thoughtful, Unsettled | Discomfort (no outlet) | Our coding |
+| Maybe veggie a few nights a week | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+
+### Family
+
+Your mum, your uncle Pete and your cousin Jess come round, and Pete's old spaniel flops under the table. Jess went vegetarian in the summer, so you've made her something separate. Pete nods at Jess's plate: "Still on the rabbit food, Jess?" Everyone laughs except Jess. Under the table, the spaniel is watching your fork. This folds in alternate A5.
+
+**First round:** how do you feel about what Pete said?
+
+| Word | Points to | Evidence |
+| --- | --- | --- |
+| Fine (calm) | — | Our coding |
+| Amused | — (opens the joking replies) | Our coding |
+| Awkward | Discomfort (no outlet) | Proposed · Rothgerber 2020 |
+| Sorry for Jess | Discomfort (no outlet) | Our coding |
+| Annoyed with Pete | Discomfort (no outlet) | Our coding |
+| Defensive | Discomfort (no outlet) | Proposed · Rothgerber 2020; Minson & Monin 2012 |
+| Guilty | Discomfort (no outlet) | Established · Rothgerber 2020 |
+
+**Second round:** what do you say?
+
+| Phrase | Follows | Points to | Evidence |
+| --- | --- | --- | --- |
+| “Leave her alone, Pete” | Sorry for Jess, Annoyed with Pete, Awkward | — | Our coding |
+| “More for us, then” | Amused | Do-gooder derogation | Our coding · Minson & Monin 2012 |
+| “Don't you miss bacon, Jess?” | Amused, Defensive | Do-gooder derogation | Our coding · Minson & Monin 2012; Markowski & Roxburgh 2019 |
+| “It's probably just a phase” | Amused, Defensive | Do-gooder derogation | Our coding · Minson & Monin 2012 |
+| “You need a bit of meat, though, Jess” | Defensive, Awkward | Meat as necessary | Established (construct) · Piazza et al. 2015 |
+| “We've always had pork on a Saturday” | Amused, Awkward, Defensive | Meat as normal | Established (construct) · Piazza et al. 2015 |
+| “Who's a good boy, then?” (to the spaniel) | Awkward, Amused | Dichotomisation | Our coding · Ang et al. 2019; Serpell 1986, via Rothgerber 2020 |
+| “I've been cutting down myself, actually” | Guilty, Awkward, Sorry for Jess | Perceived behavioural change | Established (construct) · Rothgerber 2019b; Markowski & Roxburgh 2019 |
+| “I saw something today that's stuck with me” | Guilty, Sorry for Jess, Annoyed with Pete | Discomfort (no outlet) | Our coding |
+| “I might try it your way for a bit, Jess” | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+
+### Sam
+
+Sam comes over with a bottle of wine and stories about work. Halfway through dinner, Sam laughs: "Did you hear about Mia? She cried all the way home from Hollins. Now she won't touch bacon. My sister's furious with Rob." Sam looks at your plate, then at you.
+
+**First round:** how do you feel about what Sam said?
+
+| Word | Points to | Evidence |
+| --- | --- | --- |
+| Fine (calm) | — | Our coding |
+| Amused | — (opens the joking replies) | Our coding |
+| Awkward | Discomfort (no outlet) | Proposed · Rothgerber 2020 |
+| Sorry for Mia | Discomfort (no outlet) | Our coding |
+| Glad she said it | Discomfort (no outlet) | Our coding · Wilks et al. 2021 |
+| Defensive | Discomfort (no outlet) | Proposed · Rothgerber 2020 |
+| Guilty | Discomfort (no outlet) | Established · Rothgerber 2020 |
+
+**Second round:** what do you say?
+
+| Phrase | Follows | Points to | Evidence |
+| --- | --- | --- | --- |
+| “Kids, eh. She'll be back on the bacon by Christmas” | Amused, Defensive | Meat as normal | Our coding · Wilks et al. 2021; Bagus et al. 2026 |
+| “I was there, actually. I heard her” | Awkward, Guilty, Sorry for Mia, Glad she said it | Discomfort (no outlet) | Our coding |
+| “Honestly? She had a point” | Guilty, Glad she said it, Sorry for Mia | Discomfort (no outlet) | Our coding · Wilks et al. 2021 |
+| “I know, I know. But I'm still eating it” | Guilty, Awkward, Defensive | Awareness used as justification | Our coding · Berndsen & van der Pligt 2004; Buttlar & Walther 2018 |
+| “At least Hollins does it properly” | Defensive, Awkward | Humane meat | Established (construct) · Rothgerber 2015a |
+| “Kids need meat, though. Growing bodies” | Defensive | Meat as necessary | Established (construct) · Piazza et al. 2015 |
+| “It's natural. She'll understand when she's older” | Defensive, Amused, Awkward | Meat as natural | Established (construct) · Piazza et al. 2015; Bagus et al. 2026 |
+| “Rob shouldn't have put it like that” | Awkward, Sorry for Mia, Amused | Third-party blame | Our coding · Rothgerber 2020 |
+| “We don't eat that much, do we?” | Guilty, Awkward | Perceived behavioural change | Established · Rothgerber 2019b |
+| “I've been thinking about going veggie, actually” | any feeling | Behavioural change | Established (intention) · Tian et al. 2016; Rothgerber 2020 |
+
+At every table, calm-only picks lead to everyday lines ("Nice to be home", "Pass the potatoes?", "Top up?") and record that prevention held.
+
 ## Evidence notes
 
 Searched on PubMed, 1 December 2026.
@@ -129,17 +319,49 @@ Searched on PubMed, 1 December 2026.
 - **Moral outrage** as an outlet is proposed by Rothgerber (2020) from general findings, not tested for meat, so it stays at "Proposed".
 - **The earlier headline figure** (animals killed per year to feed a family of four rising from 56 to 132) has no source, so it is dropped (decided 1 December).
 
+**Encounter 6**
+
+- **"Necessary" and the 4Ns.** Natural, normal, necessary and nice covered 83–91% of the reasons people gave for eating meat, and endorsing them went with seeing animals as having less mind and a smaller circle of moral concern (Piazza et al. 2015) → "That's what it takes to feed everyone", "It's just how farming works now".
+- **Reminders of slaughter lower appetite.** A version stressing the slaughter of a cow lowered willingness to eat beef, compared with a diagram of the cow as cuts of meat (Tian et al. 2016, Study 1) → the behavioural options after the truck. Tian et al. is now checked, not only cited via Rothgerber.
+- **Food animals get less mind than pets.** Meat eaters rated food animals' mental capacities lower than pets'; for non-meat eaters the gap was negligible, and lower ratings went with seeing animals as more edible (Ang et al. 2019) → "They don't know any different".
+
+**Encounter 7**
+
+- **Speciesism.** People value individuals of some species less than others even when beliefs about intelligence and sentience are accounted for, and speciesism predicts food choices (Caviola et al. 2019). With Ang et al. (2019), this grounds the dog at one pump, the pig at the next, and "You don't eat dogs. You just don't".
+- **Speaking up** is recorded as an action, not coded to a mechanism. The worker says nothing, so the walker hears no justification.
+- **Moral outrage** stays at "Proposed", as at the bench.
+
+**Encounter 8**
+
+- **Ambivalence.** More ambivalent meat eaters held less positive attitudes and linked meat with moral issues, and ambivalence predicted intentions to cut down (Berndsen & van der Pligt 2004). Omnivores showed more meat-related ambivalence and used moral disengagement more than non-omnivores (Buttlar & Walther 2018). "I know it's not ideal. I'm still going to eat it" is our coding of awareness used as justification.
+- **Anticipated stigma.** Non-vegans expected to be stigmatised for eating like vegans ("my family and friends would hate me") and kept their distance socially and in what they ate (Markowski & Roxburgh 2019) → Pete's teasing and the joking replies at the family table.
+- **Mia at dinner** draws on the same developmental findings as the farm (Wilks et al. 2021; Bagus et al. 2026).
+
 ## Coverage
 
-Every outlet planned for encounters 4 and 5 is offered. Do-gooder derogation, which the main eight offered only at the vegan stall, gets a second chance at the bench.
+Every outlet is offered somewhere on the walk, and all but three (awareness used as justification, moral outrage and dissociation) are offered in three or more places. Behavioural change is offered at every encounter. Counted from `garden.json`; "Hollins" is the reason for going there.
 
-| Moment | Planned in `encounters.md` | Added in this draft |
-| --- | --- | --- |
-| Why Hollins | — (new) | Humane meat; Meat as nice; Perceived behavioural change |
-| 4 Farm open day | Humane meat; Dichotomisation; Dissociation; Denying animal mind; Meat as natural | Meat as normal; Avoidance; Perceived behavioural change |
-| 5 A headline on your phone | Avoidance; Wilful ignorance; Third-party blame; Moral outrage | Do-gooder derogation; Humane meat; Denying animal mind |
+| Mechanism | Offered at |
+| --- | --- |
+| Avoidance | 2, 3, 4, 5, 6, 7, 8 |
+| Wilful ignorance | 2, 5, 6 |
+| Dissociation | 2, 4 |
+| Perceived behavioural change | 1, 3, 4, 8, Hollins |
+| Humane meat | 2, 4, 5, 6, 8, Hollins |
+| Do-gooder derogation | 3, 5, 8 (family) |
+| Denying animal mind | 3, 4, 5, 6, 7 |
+| Dichotomisation | 4, 7, 8 (family) |
+| Meat as natural | 2, 4, 7, 8 |
+| Meat as normal | 1, 3, 4, 6, 8 |
+| Meat as nice | 1, 2, 3, 8, Hollins |
+| Meat as necessary | 1, 3, 6, 7, 8 |
+| Third-party blame | 5, 6, 7, 8 |
+| Moral outrage | 5, 7 |
+| Behavioural change | 1, 2, 3, 4, 5, 6, 7, 8 |
+| Awareness used as justification | 8 (alone, Sam) |
+| Meat attachment | 1, 3, 8 |
 
-Behavioural change is offered in every second round. The coverage check in `encounters.md` is updated once batch 2 is in.
+At dinner each walker sees one table, so some outlets depend on the company they chose: do-gooder derogation and dichotomisation only at the family table, awareness used as justification only alone or with Sam. Dissociation is offered only at the butcher's window and the farm, so a walker who walks on at both never meets it.
 
 ## Decided, 1 December 2026
 
@@ -149,13 +371,22 @@ Behavioural change is offered in every second round. The coverage check in `enco
 - **The "56 to 132" figure is dropped.**
 - **The child's question is redrafted.** A five-year-old can't read the sign and wouldn't jump from autumn to bacon on her own. Now she asks what the sign says, her parents answer between them, and only the last step, "Was it one of them?", is hers.
 
-**To check:** the redrafted exchange at the pen, in step 3 of encounter 4 above.
+The redrafted exchange at the pen was agreed, including Rob's name.
 
-To walk these, the prototype needs three small additions: a question per look-closer step (`ladder[].prompt1`), words that appear only after the child (`minLadder`), and the farm shop (`shop`). They come with v0.4.
+## Questions for the owner: batch 2
+
+1. **The petrol station's intensity.** The stick coming down twice is the most explicit moment of the walk. Right level, or shoving only?
+2. **Saying something.** Speaking up is recorded as an action, and the worker says nothing back. Should it lead to its own words (what you shouted, then what you thought), or the same two rounds as watching, as drafted?
+3. **Dissociation is thin.** It is offered only at the butcher's window and the farm. Add a phrase at dinner, such as "Sausages don't look like pigs anyway" at the alone and Sam tables?
+4. **The family table** brings four new characters at once: your mum, uncle Pete, cousin Jess and a spaniel. Right for a family dinner, or too many for one short scene?
+5. **Sam's story about Mia** closes the Hollins thread at dinner, but only for walkers who chose Sam. Walkers who skipped the pen hear it as news. Does that work?
+6. **Wording.** Any phrase that doesn't sound like a person.
+
+To walk both batches, v0.4 needs: a question per look-closer step (`ladder[].prompt1`), words that appear only after the child (`minLadder`) or only if you watched the video (`requires`), the farm shop (`shop`), three choices at the petrol station, and at dinner the company and cooking choices, unpacking text that follows the purchase (`unpack`), and the three tables (`tables`).
 
 ## Sources
 
-New in this batch, each checked on PubMed. Sources already cited for encounters 1–3 are in [`encounters.md`](encounters.md).
+New in batches 1 and 2, each checked on PubMed. Sources already cited for encounters 1–3 are in [`encounters.md`](encounters.md).
 
 - Bagus, T., McGuire, L., & Beißert, H. (2026). Reasoning about eating animals across the lifespan. *Appetite*, 217, 108333. https://doi.org/10.1016/j.appet.2025.108333
 - Bastian, B., Loughnan, S., Haslam, N., & Radke, H. R. M. (2012). Don't mind meat? The denial of mind to animals used for human consumption. *Personality and Social Psychology Bulletin*, 38(2), 247–256. https://doi.org/10.1177/0146167211424291
@@ -169,4 +400,10 @@ New in this batch, each checked on PubMed. Sources already cited for encounters 
 - Silva Souza, L. G., & O'Dwyer, E. (2022). Animal rights, environment, or health? Effects of argument type and dissonance on the attitudes toward the consumption of animals. *Appetite*, 176, 106129. https://doi.org/10.1016/j.appet.2022.106129
 - Wilks, M., Caviola, L., Kahane, G., & Bloom, P. (2021). Children prioritize humans over animals less than adults do. *Psychological Science*, 32(1), 27–38. https://doi.org/10.1177/0956797620960398
 
-Cited here but not yet checked separately: Tian et al. 2016 (via Rothgerber 2020).
+- Ang, C. S., Chan, N. N., & Singh, L. (2019). A comparison study of meat eaters and non-meat eaters on mind attribution and moral disengagement of animals. *Appetite*, 136, 80–85. https://doi.org/10.1016/j.appet.2019.01.019
+- Berndsen, M., & van der Pligt, J. (2004). Ambivalence towards meat. *Appetite*, 42(1), 71–78. https://doi.org/10.1016/S0195-6663(03)00119-3
+- Buttlar, B., & Walther, E. (2018). Measuring the meat paradox: How ambivalence towards meat influences moral disengagement. *Appetite*, 128, 152–158. https://doi.org/10.1016/j.appet.2018.06.011
+- Caviola, L., Everett, J. A. C., & Faber, N. S. (2019). The moral standing of animals: Towards a psychology of speciesism. *Journal of Personality and Social Psychology*, 116(6), 1011–1029. https://doi.org/10.1037/pspp0000182
+- Tian, Q., Hilton, D., & Becker, M. (2016). Confronting the meat paradox in different cultural contexts: Reactions among Chinese and French participants. *Appetite*, 96, 187–194. https://doi.org/10.1016/j.appet.2015.09.009
+
+Cited here only via Rothgerber 2020: Serpell 1986. Markowski & Roxburgh 2019 and Piazza et al. 2015 are listed in `encounters.md`.
